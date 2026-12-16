@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de65257d04f31064eb52cf5fcaf266c9, type: 3}
+  m_Name: Car_hatch_kiwi
+  m_EditorClassIdentifier: Assembly-CSharp::HighwayRacer.CarDefinition
+  carId: hatch_kiwi
+  displayName: Kiwi Hatch
+  description: Tiny, light and cheap. Slow and fragile, but nimble enough to slip through traffic.
+  tier: 1
+  price: 0
+  menuColor: {r: 0.6911765, g: 0.85294116, b: 0.36764705, a: 1}
+  modelPrefab: {fileID: 7101002735532385440, guid: 88d4309244ff3714d8f688d9cb05b38c, type: 3}
+  minSpeedKmh: 70
+  maxSpeedKmh: 172
+  nitroMaxSpeedKmh: 228
+  acceleration: 7.5
+  nitroAcceleration: 15
+  brakeDeceleration: 18
+  coastDeceleration: 3.5
+  maxLateralSpeed: 10.5
+  lateralAcceleration: 36
+  maxHealth: 70
+  nitroCapacitySeconds: 3
+  upgradeBaseCost: 150
+  engineTopSpeedPerLevel: 6
+  engineAccelPerLevel: 0.6
+  nitroSecondsPerLevel: 0.5
+  armorHealthPerLevel: 12
+  handlingLateralPerLevel: 0.6
+  handlingAccelPerLevel: 3

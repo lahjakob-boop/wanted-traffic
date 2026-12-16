@@ -136,3 +136,14 @@ crashlytics-build.properties
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+HighwayRacer/[Ll]ibrary/
+HighwayRacer/[Tt]emp/
+HighwayRacer/[Oo]bj/
+HighwayRacer/[Ll]ogs/
+HighwayRacer/[Bb]uild*/
+HighwayRacer/[Uu]ser[Ss]ettings/
+HighwayRacer/Backups/
+HighwayRacer/.vs/
+*.csproj
+*.sln

@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de65257d04f31064eb52cf5fcaf266c9, type: 3}
+  m_Name: Car_stylized_sedan
+  m_EditorClassIdentifier: Assembly-CSharp::HighwayRacer.CarDefinition
+  carId: stylized_sedan
+  displayName: Sunburst 77
+  description: The yellow widebody street brawler. Balanced, tough and great at drifting.
+  tier: 2
+  price: 2500
+  menuColor: {r: 0.93235296, g: 0.72058827, b: 0.30294117, a: 1}
+  modelPrefab: {fileID: 2457711394880635479, guid: d281850950fce6b48a3fad0470ddad46, type: 3}
+  minSpeedKmh: 70
+  maxSpeedKmh: 190
+  nitroMaxSpeedKmh: 255
+  acceleration: 9
+  nitroAcceleration: 18
+  brakeDeceleration: 20
+  coastDeceleration: 3.5
+  maxLateralSpeed: 11
+  lateralAcceleration: 38
+  maxHealth: 90
+  nitroCapacitySeconds: 4
+  upgradeBaseCost: 300
+  engineTopSpeedPerLevel: 6
+  engineAccelPerLevel: 0.6
+  nitroSecondsPerLevel: 0.5
+  armorHealthPerLevel: 12
+  handlingLateralPerLevel: 0.6
+  handlingAccelPerLevel: 3

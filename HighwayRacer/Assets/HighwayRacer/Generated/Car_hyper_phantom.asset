@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de65257d04f31064eb52cf5fcaf266c9, type: 3}
+  m_Name: Car_hyper_phantom
+  m_EditorClassIdentifier: Assembly-CSharp::HighwayRacer.CarDefinition
+  carId: hyper_phantom
+  displayName: Phantom X
+  description: The ultimate hypercar. Insane top speed, razor handling and the biggest nitro tank.
+  tier: 5
+  price: 25000
+  menuColor: {r: 0.59705883, g: 0.35588235, b: 0.89705884, a: 1}
+  modelPrefab: {fileID: 8581970848177217016, guid: 05b2af1ee3042f64a96244ed7858dc9f, type: 3}
+  minSpeedKmh: 70
+  maxSpeedKmh: 250
+  nitroMaxSpeedKmh: 322
+  acceleration: 13
+  nitroAcceleration: 24
+  brakeDeceleration: 24
+  coastDeceleration: 3.5
+  maxLateralSpeed: 13.5
+  lateralAcceleration: 48
+  maxHealth: 110
+  nitroCapacitySeconds: 6
+  upgradeBaseCost: 1200
+  engineTopSpeedPerLevel: 6
+  engineAccelPerLevel: 0.6
+  nitroSecondsPerLevel: 0.5
+  armorHealthPerLevel: 12
+  handlingLateralPerLevel: 0.6
+  handlingAccelPerLevel: 3

@@ -1,0 +1,1034 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 39376)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 2496)
+VBCSCompiler prewarm took 18.27 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.6/staging' branch; Version is '6000.6.7f1 (b22767f04f04) revision 11675495'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-USER" at "2026-12-16T21:15:08.5271457Z"
+OS: 'Windows 11  (10.0.26300) Professional' Language: 'en' Physical Memory: 32690 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-16T21:15:08Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 22868, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              0d5d9bf6cdbb489eabdb4aa5bfaea3b4
+  Correlation Id:          5ecf9381e463fd2ca1fcc39cd2fc65a6
+  External correlation Id: 5837751794910704339
+  Machine Id:              typtZ0pczW+V1/dIYi4uXpn+F+g=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-USER" (connect: 0.00s, validation: 0.00s, handshake: 0.06s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-USER-notifications" at "2026-12-16T21:15:08.5867414Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 6872896095039-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.07s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.7f1\Editor\Unity.exe
+-batchmode
+-quit
+-projectPath
+C:\Users\USER\Desktop\HighwayRacer
+-executeMethod
+HighwayRacer.EditorTools.HighwayRacerBuilder.BuildGame
+-logFile
+C:\Users\USER\Desktop\HighwayRacer\build_log.txt
+Successfully changed project path to: C:\Users\USER\Desktop\HighwayRacer
+C:/Users/USER/Desktop/HighwayRacer
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Logging is directed to a specific file, skipping project log.
+Player connection [38820]  Target information:
+
+Player connection [38820]  * "[IP] 192.168.1.212 [Port] 55504 [Flags] 2 [Guid] 1689781082 [EditorId] 1689781082 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-IE3SU88) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [38820] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [38820] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-18452" after 0.3 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+Launching Unity Data Store - C:/Program Files/Unity/Hub/Editor/6000.6.7f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = C:/Users/USER/Desktop/HighwayRacerUnity Data Store running and initialised
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.7f1 (b22767f04f04)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.7f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/USER/Desktop/HighwayRacer/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 4070 (ID=0x2786)
+    Vendor:   NVIDIA
+    VRAM:     12012 MB
+    Driver:   32.0.16.1088
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.7f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.7f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.7f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.7f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56452
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.7f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.7f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.005816 seconds.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.703 seconds
+Domain Reload Profiling: 1319ms
+	BeginReloadAssembly (162ms)
+		CreateAndSetChildDomain (19ms)
+	RebuildCommonClasses (5ms)
+	RebuildNativeTypeToScriptingClass (17ms)
+	initialDomainReloadingComplete (90ms)
+	LoadAllAssembliesAndSetupDomain (341ms)
+		LoadAssemblies (137ms)
+		TypeCache.Refresh (225ms)
+			TypeCache.ScanAssembly (210ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (704ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (103ms)
+			ProcessInitializeOnLoadAttributes (119ms)
+			ProcessInitializeOnLoadMethodAttributes (250ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 55 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.ai.navigation@2.0.16 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.ai.navigation@d0cf77b009bb)
+    com.unity.analytics@3.8.2 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.analytics@c9d14a6bdec6)
+    com.unity.collab-proxy@2.13.6 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4)
+    com.unity.ide.rider@3.1.0 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.ide.rider@570989d4a882)
+    com.unity.ide.visualstudio@2.0.26 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.ide.visualstudio@a99d56dec63f)
+    com.unity.purchasing@4.15.0 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.purchasing@ffbc76639aab)
+    com.unity.xr.legacyinputhelpers@3.0.1 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.xr.legacyinputhelpers@3f62d634f63b)
+    com.unity.services.core@1.18.0 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.services.core@3464cb68d709)
+    com.unity.services.analytics@6.3.0 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.services.analytics@cde4e6cf92f9)
+    com.unity.nuget.newtonsoft-json@3.2.2 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.nuget.newtonsoft-json@4dfd81071c64)
+  Built-in packages:
+    com.unity.2d.sprite@1.0.0 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.2d.sprite@752945c75a6f)
+    com.unity.2d.tilemap@1.0.0 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.2d.tilemap@f4c7bd71ac8a)
+    com.unity.multiplayer.center@2.1.0 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.multiplayer.center@95d2d3515ad6)
+    com.unity.test-framework@1.8.0 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.test-framework@ee3fe9477490)
+    com.unity.timeline@6.6.0 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.timeline@5aa4cbea9cc5)
+    com.unity.ugui@2.6.0 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.ugui@eb824e41fbc7)
+    com.unity.modules.accessibility@1.0.0 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tetgen@1.0.0 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.modules.tetgen)
+    com.unity.modules.tilemap@1.0.0 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.timelinefoundation@1.0.0 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.modules.timelinefoundation)
+    com.unity.modules.ui@1.0.0 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.ext.nunit@2.1.0 (location: C:\Users\USER\Desktop\HighwayRacer\Library\PackageCache\com.unity.ext.nunit@0198eae3b53e)
+[Package Manager] com.unity.analytics is deprecated: This package is deprecated and won't be compatible with future Unity versions. It will only receive critical updates, with no new features or bug fixes. Migrate to Unity Analytics: https://docs.unity.com/en-us/analytics
+[Package Manager] com.unity.purchasing@4.15.0 is deprecated: Unity IAP 4 is unsupported as of June 8, 2026. IAP 5 is the supported version going forward.
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.02 seconds
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.7f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/USER/Desktop/HighwayRacer
+DisplayProgressbar: Compiling Scripts
+ExitCode: 4 Duration: 0s507ms
+Rebuilding DAG because FileSignature timestamp changed: Library/Bee/1900b0aE-inputdata.json
+[661/847    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra requires additional run (0.48 seconds), 2 items updated, 660 evaluated
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.7f1\Editor\Data\DotNetSdk\dotnet.exe "C:\Program Files\Unity\Hub\Editor\6000.6.7f1\Editor\Data\Tools\BuildPipeline\ScriptCompilationBuildProgram.exe" "Library/Bee/1900b0aE.dag.json" "Library/Bee/1900b0aE-inputdata.json" "Library\Bee\buildprogram0.traceevents"
+WorkingDir: C:/Users/USER/Desktop/HighwayRacer
+ExitCode: 0 Duration: 1s17ms
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.7f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --dagfilejson="Library\Bee\1900b0aE.dag.json" --profile="Library/Bee/backend2.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/USER/Desktop/HighwayRacer
+ExitCode: 0 Duration: 1s796ms
+Finished compiling graph: 850 nodes, 15294 flattened edges (13346 ToBuild, 126 ToUse), maximum node priority 774
+[479/847    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.rsp
+[480/847    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.rsp
+[661/847    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[839/847    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+[840/847    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll, with 148 defines and 328 references
+
+processors: zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+[841/847    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[842/847    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+[843/847    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+[844/847    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 146 defines and 348 references
+
+processors: zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+[845/847    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[846/847    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+*** Tundra build success (1.77 seconds), 11 items updated, 847 evaluated
+Total cache size 14361944
+Total cache size after purge 14361944, took 00:00:00.0792559
+AssetDatabase: script compilation time: 3.997886s
+Begin MonoManager ReloadAssembly
+Refreshing native plugins compatible for Editor in 7.24 ms, found 3 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.869 seconds
+Domain Reload Profiling: 1815ms
+	BeginReloadAssembly (253ms)
+		DisableScriptedObjects (25ms)
+		CreateAndSetChildDomain (41ms)
+	RebuildCommonClasses (8ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (76ms)
+	LoadAllAssembliesAndSetupDomain (593ms)
+		LoadAssemblies (416ms)
+		TypeCache.Refresh (102ms)
+			TypeCache.ScanAssembly (90ms)
+		AnalyzeDomain (39ms)
+			BuildScriptInfoCaches (36ms)
+	FinalizeReload (870ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (108ms)
+			ProcessInitializeOnLoadAttributes (225ms)
+			ProcessInitializeOnLoadMethodAttributes (283ms)
+			AfterProcessingInitializeOnLoad (15ms)
+		AwakeInstancesAfterBackupRestoration (28ms)
+Starting new worker id: 0 with log in C:/Users/USER/Desktop/HighwayRacer/Logs/AssetImportWorkerHW0.log
+Importing 'GUID: 51f5cc264acee7047bd7de11a3ec90e1 - Path: Assets/HighwayRacer/Models/PhantomX.fbx' with importer (FBXImporter)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Imported 'GUID: 51f5cc264acee7047bd7de11a3ec90e1' -> (Import Result ID: 'c90d9340ef71ab71a0f18d1e1e6ca832') in 0.118 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5a878a246ad6d90f9491de23f1808361 DependenciesID=60489d4a3839d2a2539e634e954c5e85 StaticDependenciesID=48f9983b96b452245401ee271472bc98 
+Importing 'GUID: 3aa608a8903b69a4baac3a43f51bccd2 - Path: Assets/HighwayRacer/Models/BruteV8.fbx' with importer (FBXImporter)
+Imported 'GUID: 3aa608a8903b69a4baac3a43f51bccd2' -> (Import Result ID: '6e0c4fe1d518ae40f59c65a53b66288d') in 0.039 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=56b974dbdfeb37b8700eb351de2ac727 DependenciesID=2592ddc3d96b03707c5de67cc41046b3 StaticDependenciesID=a873eab51d2cf0b60c41e3451923bd63 
+Importing 'GUID: dd7b72636ac8b7040bd6f9737ddce949 - Path: Assets/HighwayRacer/Models/KiwiHatch.fbx' with importer (FBXImporter)
+Imported 'GUID: dd7b72636ac8b7040bd6f9737ddce949' -> (Import Result ID: '00e4e2c72a51db9f72276850ab40dd9f') in 0.032 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7b0d63fab39cb00782752bb20f82d3f7 DependenciesID=6f78d6682e42c8616d66a9c970cdc98e StaticDependenciesID=755fb195a9bf7770f35ce92fb3ee314c 
+Importing 'GUID: de054b9d908a4fd44b952747b25a7e24 - Path: Assets/HighwayRacer/Models/ArrowGT.fbx' with importer (FBXImporter)
+Imported 'GUID: de054b9d908a4fd44b952747b25a7e24' -> (Import Result ID: '34e4c8fab3bb461b2a831bc82e6df69d') in 0.037 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bf9058966efa7a7f9aa774edcca8cb1c DependenciesID=cf058fabe4f00c0ad98889f329178ad4 StaticDependenciesID=da7d03fcbeefbef5b972b04fb597f9ae 
+Importing 'GUID: b80d86457b298e64ea502abbd7451e37 - Path: Assets/HighwayRacer/Generated/Prefabs/PlayerCar.prefab' with importer (PrefabImporter)
+Imported 'GUID: b80d86457b298e64ea502abbd7451e37' -> (Import Result ID: '147f0e61993098754207b21b4254c082') in 0.015 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=89206772b8a8e15970ae8afc965b2579 DependenciesID=6262f0d777d9ad07737638a11beba6d5 StaticDependenciesID=fd5d81ab58ad43d733246f21fc501a49 
+Refreshing native plugins compatible for Editor in 5.84 ms, found 3 plugins.
+
+Asset Pipeline Refresh (id=4e4100d0637e3b1489e21099ceb9fed3): Total: 7.125 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=5 (actual=5, local cache=0, cache server=0)
+		Asset DB Process Time: managed=18 ms, native=1652 ms
+		Asset DB Callback time: managed=314 ms, native=38 ms
+		Scripting: domain reloads=1, domain reload time=1031 ms, compile time=4001 ms, other=68 ms
+		Project Asset Count: scripts=864, non-scripts=1265
+		Asset File Changes: new=14, changed=38, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 26.952ms
+	ApplyChangesToAssetFolders: 0.840ms
+	Scan: 237.307ms
+	Collect global state as custom dependencies: 9.300ms
+	OnSourceAssetsModified: 0.697ms
+	CategorizeScriptCompilationAssets: 31.624ms
+	ProcessAssetsWithTransientArtifactChanges: 49.696ms
+	CategorizeAssets: 15.509ms
+	CompileScripts: 4000.784ms
+	ImportOutOfDateAssets: 1144.169ms (887.425ms without children)
+		ImportManagerImport: 243.738ms (1.923ms without children)
+			UpdateCategorizedAssets: 0.053ms
+		UnloadImportedAssets: 1.045ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.262ms
+		ImportSchedulerStart: 11.691ms
+	PostProcessAllAssets: 320.885ms
+		XRBuildSystem.XRAssetImported 2.880ms
+		VersionControlSettings.HiddenFilePostprocess 0.760ms
+		PostProcessCallbackCreateDeferredMaterials 0.288ms
+		ShaderAssetModifiedCallback 0.153ms
+		ComputeShaderImportPostprocess 0.079ms
+		LocalizationDatabase.AssetDatabasePostprocessCallback 0.053ms
+		MonoPostProcessAllAssets: 312.885ms
+			SyncVS.PostprocessSyncProject 211.700ms
+			AssetPostprocessor.OnPostprocessAllAssets 56.687ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 10.655ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 8.387ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 5.205ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 2.365ms
+			AssetChangedListener.OnPostprocessAllAssets 1.842ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.458ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.839ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 0.738ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.618ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 0.545ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.438ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.430ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.329ms
+			AssetProcessor.OnPostprocessAllAssets 0.290ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.254ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.242ms
+			AssetEvents.OnPostprocessAllAssets 0.213ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.167ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.153ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.149ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.149ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.135ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.134ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.128ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.123ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.100ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.087ms
+	PostAssetChangesProfiler: 7.052ms
+	UnloadStreamsBegin: 1.910ms
+	PersistCurrentRevisions: 0.158ms
+	GenerateScriptTypeHashes: 1.354ms
+	GenerateScriptTypeSerializationHashes: 2.770ms
+	Untracked: 1256.015ms
+
+Application.AssetDatabase Initial Refresh End
+Scanning for USB devices : 11.491ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-HighwayRacer
+Unloading 8 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 3365 unused Assets / (2.1 MB). Loaded Objects now: 4080.
+Memory consumption went from 325.5 MB to 323.4 MB.
+Total: 10.885800 ms (FindLiveObjects: 0.291100 ms CreateObjectMapping: 0.130000 ms MarkObjects: 9.690400 ms  DeleteObjects: 0.646700 ms)
+
+DisplayProgressbar: Highway Racer
+Importing 'GUID: dd7b72636ac8b7040bd6f9737ddce949 - Path: Assets/HighwayRacer/Models/KiwiHatch.fbx' with importer (FBXImporter)
+Imported 'GUID: dd7b72636ac8b7040bd6f9737ddce949' -> (Import Result ID: '61ded872e2779aedf88c50a5eb147f95') in 0.024 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9973cc38102541542a126173bae58202 DependenciesID=7956aaccf3925f4ae80e7837ea6e2610 StaticDependenciesID=b6a897e2e28ae641d86db4212131b594 
+Refreshing native plugins compatible for Editor in 4.71 ms, found 3 plugins.
+Asset Pipeline Refresh (id=0bb7f547563826141b8ff8581d5acffe): Total: 0.101 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 6eb4708efb37dc14f9bdce402e5b33b3 - Path: Assets/HighwayRacer/Generated/Materials/Car_Paint_hatch_kiwi.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 6eb4708efb37dc14f9bdce402e5b33b3' -> (Import Result ID: '8d03e46193f66a6bf82bbf5edb3748b8') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=56760cf2d61472458845b171c8862ffb DependenciesID=3fde7886f04e40bf54c66a0737834249 StaticDependenciesID=4ead3bb3d95b24e37bbc959ce8ba8513 
+Refreshing native plugins compatible for Editor in 4.80 ms, found 3 plugins.
+Asset Pipeline Refresh (id=cad15b646e45d8849a7e7544cabd42e4): Total: 0.026 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: e13fbfa1aff3a974394f4e399597e98c - Path: Assets/HighwayRacer/Generated/Materials/Car_Stripe_hatch_kiwi.mat' with importer (NativeFormatImporter)
+Imported 'GUID: e13fbfa1aff3a974394f4e399597e98c' -> (Import Result ID: '6389b5df3afc98360498c17fb4eb90fd') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=5730a7932d9477337c4dd7039c9acd94 DependenciesID=624da367790e95991bdc1caaf1bab2e7 StaticDependenciesID=9ed83e0d1dba4516407a2968270e7885 
+Refreshing native plugins compatible for Editor in 5.22 ms, found 3 plugins.
+Asset Pipeline Refresh (id=0e3971d3e5d0719489c6ae925b5a16c5): Total: 0.025 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 4a02981f86ac7b44cbe239c32ab5f2d9 - Path: Assets/HighwayRacer/Generated/Materials/Car_Rim_hatch_kiwi.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 4a02981f86ac7b44cbe239c32ab5f2d9' -> (Import Result ID: 'abff2455b2bde81bc3d238b51b45ec01') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=8a1a811ef217abbffd9063fe07344107 DependenciesID=74b61d62b2d121d9a34c5ff2e2000a07 StaticDependenciesID=3470507958c665b37bddbf7562d72caa 
+Refreshing native plugins compatible for Editor in 5.15 ms, found 3 plugins.
+Asset Pipeline Refresh (id=3393d4534418ae647aec24090f5a9f78): Total: 0.027 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: bc2d0e8ba8166cf488d7a7a159a82acd - Path: Assets/HighwayRacer/Generated/Materials/Car_Caliper_hatch_kiwi.mat' with importer (NativeFormatImporter)
+Imported 'GUID: bc2d0e8ba8166cf488d7a7a159a82acd' -> (Import Result ID: 'bfdc98479d3e083c685102cb2e178fb7') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=393606b6e46032eab5b7e9e744db9370 DependenciesID=12fa01902d31628a6a8094db8c8643b5 StaticDependenciesID=f3394e53b49f7821cc262aa18bd20985 
+Refreshing native plugins compatible for Editor in 4.83 ms, found 3 plugins.
+Asset Pipeline Refresh (id=548df61ea255b7e429cf93544bbf8b6f): Total: 0.025 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 4349f7f8540ca244a9525b240ca2c65b - Path: Assets/HighwayRacer/Generated/Materials/Car_Underglow_hatch_kiwi.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 4349f7f8540ca244a9525b240ca2c65b' -> (Import Result ID: '5cff32f121d78464de170e193ec6f927') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=cd8bee4eb6fface3aeaf2d03024a8710 DependenciesID=1947f11959897d5b9d4bd2edf5f57aee StaticDependenciesID=349508e818d87c981abb273aae920556 
+Refreshing native plugins compatible for Editor in 5.32 ms, found 3 plugins.
+Asset Pipeline Refresh (id=60c7785905f71f04ea77e136359a3845): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 88d4309244ff3714d8f688d9cb05b38c - Path: Assets/HighwayRacer/Generated/Prefabs/CarModel_hatch_kiwi.prefab' with importer (PrefabImporter)
+Imported 'GUID: 88d4309244ff3714d8f688d9cb05b38c' -> (Import Result ID: '7b563d4d79cd08ac965ff8a47257d161') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d0650dba74fe37d0148c5206fbbdf822 DependenciesID=f7cb68eaae3a29e8832790fa1565bebf StaticDependenciesID=5beb1f24e35ae2b36a1ac5733e4f5e87 
+Refreshing native plugins compatible for Editor in 4.98 ms, found 3 plugins.
+Asset Pipeline Refresh (id=62c3c08b3a5aab74f959493fa1a130f9): Total: 0.031 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 66196ca70d69d00449038fa2dfaa8fd4 - Path: Assets/HighwayRacer/Generated/Materials/Car_Paint_stylized_sedan.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 66196ca70d69d00449038fa2dfaa8fd4' -> (Import Result ID: '45f53397c560bea7c140322393769712') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=7a6d114ac2dcaabe0208d44c32189294 DependenciesID=f1e13b93ff082a629283532a984d9442 StaticDependenciesID=5fb5de7c21cf7fb7e34570392164cde5 
+Refreshing native plugins compatible for Editor in 5.15 ms, found 3 plugins.
+Asset Pipeline Refresh (id=72dbf211dfbb03041924e7f73c587ac8): Total: 0.023 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: f4676d671ef05c54c90c1f124c19c3ee - Path: Assets/HighwayRacer/Generated/Materials/Car_Stripe_stylized_sedan.mat' with importer (NativeFormatImporter)
+Imported 'GUID: f4676d671ef05c54c90c1f124c19c3ee' -> (Import Result ID: '4f637865657eeb6b5e81917474f89fc6') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=411487ea2adeb0537f8df3a73527e6be DependenciesID=5f1101caa93b7b463bd74a17dbab53c2 StaticDependenciesID=f1ca9b75dabb8a41c54364e3f4134b47 
+Refreshing native plugins compatible for Editor in 4.73 ms, found 3 plugins.
+Asset Pipeline Refresh (id=ef6b721e32d25e14ea3b0ed2d4e5bc49): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 739679f1fd99523498fb3781ac032073 - Path: Assets/HighwayRacer/Generated/Materials/Car_Rim_stylized_sedan.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 739679f1fd99523498fb3781ac032073' -> (Import Result ID: 'b8c8e5f4d8979f66671610c9c9e28d7a') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=547134a97730d7e337c84e0bf5de7bf0 DependenciesID=4dfbdda3dd60f50fd82eb75f2a5170eb StaticDependenciesID=926d55e909863598fb09adc220290d42 
+Refreshing native plugins compatible for Editor in 4.69 ms, found 3 plugins.
+Asset Pipeline Refresh (id=36507b738365a9f479db487dec7e7594): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 42c6aa51d8a5584468591a0721c89d2c - Path: Assets/HighwayRacer/Generated/Materials/Car_Caliper_stylized_sedan.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 42c6aa51d8a5584468591a0721c89d2c' -> (Import Result ID: '8f0c78503531a44eca6f4f42cac52b6a') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=48696955bc2f961e8c3de581b65d084c DependenciesID=17f27c78819e6547b3ed79cea4ad1630 StaticDependenciesID=128790bfcb00a46b07686d17c46ccd22 
+Refreshing native plugins compatible for Editor in 4.72 ms, found 3 plugins.
+Asset Pipeline Refresh (id=9e4a4be898f020d42a5e73b99832fcc1): Total: 0.023 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 9871eea074a005144a15a2c74ecc22cb - Path: Assets/HighwayRacer/Generated/Materials/Car_Underglow_stylized_sedan.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 9871eea074a005144a15a2c74ecc22cb' -> (Import Result ID: '9d1677831759b5ef2c12da3bb3bf2525') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=07fce611fa60c8e9e807914a0eda2844 DependenciesID=f1fdbc6cdc37217c41ecd2c3ba1f9b64 StaticDependenciesID=10dd58240b5a6597149f831783f4d48e 
+Refreshing native plugins compatible for Editor in 4.63 ms, found 3 plugins.
+Asset Pipeline Refresh (id=920d628ba9945f547b11c131b4d5ae15): Total: 0.023 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: d281850950fce6b48a3fad0470ddad46 - Path: Assets/HighwayRacer/Generated/Prefabs/CarModel_stylized_sedan.prefab' with importer (PrefabImporter)
+Imported 'GUID: d281850950fce6b48a3fad0470ddad46' -> (Import Result ID: '7bd41179a55425a362a358196057734d') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0fbd6cae81fa1662c49c65cc04df50b6 DependenciesID=95b3b9b88db46a67ffba8238c0b6bc19 StaticDependenciesID=8445d3dc53633432ea1dc0ee3307d60f 
+Refreshing native plugins compatible for Editor in 4.87 ms, found 3 plugins.
+Asset Pipeline Refresh (id=23ca3cb7d10196843b4bdae3614a9955): Total: 0.031 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 3aa608a8903b69a4baac3a43f51bccd2 - Path: Assets/HighwayRacer/Models/BruteV8.fbx' with importer (FBXImporter)
+Imported 'GUID: 3aa608a8903b69a4baac3a43f51bccd2' -> (Import Result ID: '1db5521a4c464dc6457f8af2dd25e01a') in 0.026 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7ee3328eb80396a961706344127d9132 DependenciesID=832df45276753fc3ecc41c50006e30ca StaticDependenciesID=9f054a1be9bb0e5b44e9610f1e0f2d97 
+Refreshing native plugins compatible for Editor in 6.24 ms, found 3 plugins.
+Asset Pipeline Refresh (id=6a48ae2b420d0ea4d834cf806a6429ef): Total: 0.059 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: d56d818c81c4d414e9246a3a0f02f166 - Path: Assets/HighwayRacer/Generated/Materials/Car_Paint_muscle_brute.mat' with importer (NativeFormatImporter)
+Imported 'GUID: d56d818c81c4d414e9246a3a0f02f166' -> (Import Result ID: 'b1a89cf954e3ed4d8b603f02d224e5a8') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=67a14a0b608119ce9493463d125bac81 DependenciesID=0eb70c3e72c8d3ac1e48618908c9dad0 StaticDependenciesID=1597eff0dcd54b2498df40bbbfb5f3ec 
+Refreshing native plugins compatible for Editor in 5.02 ms, found 3 plugins.
+Asset Pipeline Refresh (id=0cc126b492627f840b110759a51a2cdc): Total: 0.025 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 53454da5b3672614099f8fbb4978e74c - Path: Assets/HighwayRacer/Generated/Materials/Car_Stripe_muscle_brute.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 53454da5b3672614099f8fbb4978e74c' -> (Import Result ID: '556dc52459817b6eeac1a686849d7c1a') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=7a7faad4edd7b4aa6310a375120dc835 DependenciesID=4ccbd2eff2b1875b1bc2923104421630 StaticDependenciesID=296713308c987f2c2c65d33a030ffe44 
+Refreshing native plugins compatible for Editor in 4.86 ms, found 3 plugins.
+Asset Pipeline Refresh (id=c12587b5d9dbc3245bc0af6d0237072d): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: c298201af1679d2479aeeebb5fd9ecdd - Path: Assets/HighwayRacer/Generated/Materials/Car_Rim_muscle_brute.mat' with importer (NativeFormatImporter)
+Imported 'GUID: c298201af1679d2479aeeebb5fd9ecdd' -> (Import Result ID: '925357a7ca0552665b2dee8f153397fd') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=308c460610884ee015c71bbce1e09a72 DependenciesID=f45bc6dc1eb302a778b7fa1e76ec537d StaticDependenciesID=2b79f7432882a6de01e8110f514511c9 
+Refreshing native plugins compatible for Editor in 4.79 ms, found 3 plugins.
+Asset Pipeline Refresh (id=324fa7ac6d073ae438b0353b5de22902): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 58e83f0d750c0b74695d360c8faffc84 - Path: Assets/HighwayRacer/Generated/Materials/Car_Caliper_muscle_brute.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 58e83f0d750c0b74695d360c8faffc84' -> (Import Result ID: '42bc7d1e90ee692235d41e322da3477e') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=a7d8418b9bc584a7cbc04476c610b3ae DependenciesID=25a73e0d11d5afff4dd266aaacb87010 StaticDependenciesID=b783d03f2d97349b86826cc7825aa29a 
+Refreshing native plugins compatible for Editor in 4.83 ms, found 3 plugins.
+Asset Pipeline Refresh (id=31670ea057d817a4fac9bcdccc56be08): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 37f1cfa5aeae2a4409156b03abe6f146 - Path: Assets/HighwayRacer/Generated/Materials/Car_Underglow_muscle_brute.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 37f1cfa5aeae2a4409156b03abe6f146' -> (Import Result ID: '8d03ff9f48c80a998f131f903e00ddc7') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=ed43f612ce25466c9fdaa05e4136d6df DependenciesID=b3d00cc4544ba53b5113d57e5ee3fbee StaticDependenciesID=c807838f31727a9187283a80d02923e4 
+Refreshing native plugins compatible for Editor in 4.74 ms, found 3 plugins.
+Asset Pipeline Refresh (id=d2ec4f8fd2a95a547802b594f07ef41c): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 4cb3598a16333ee43b59cd3995548abd - Path: Assets/HighwayRacer/Generated/Prefabs/CarModel_muscle_brute.prefab' with importer (PrefabImporter)
+Imported 'GUID: 4cb3598a16333ee43b59cd3995548abd' -> (Import Result ID: 'ccede6ecfb691f0332e89e0a8ef36ffa') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=053be74562103378b2d94afff807b579 DependenciesID=1ded1b1e51941b42cc4a84c18fc2733b StaticDependenciesID=56297471af9c42d9c7be05480b4387ec 
+Refreshing native plugins compatible for Editor in 4.68 ms, found 3 plugins.
+Asset Pipeline Refresh (id=2432d84e281d46e439105644dc92e784): Total: 0.033 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: de054b9d908a4fd44b952747b25a7e24 - Path: Assets/HighwayRacer/Models/ArrowGT.fbx' with importer (FBXImporter)
+Imported 'GUID: de054b9d908a4fd44b952747b25a7e24' -> (Import Result ID: 'e2767a8135b8305be6ec74dd4e5be9ee') in 0.026 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4df36ec30af862634494427818d0e0f3 DependenciesID=49bb9db672b80131e14734c4e69628f7 StaticDependenciesID=a2f45524e9614005e954adae1a0f6518 
+Refreshing native plugins compatible for Editor in 4.76 ms, found 3 plugins.
+Asset Pipeline Refresh (id=4515f4c4a0ce36f4689ebf7873ef82e3): Total: 0.056 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 56eaa862e692a2d40aee9fcd3284bc70 - Path: Assets/HighwayRacer/Generated/Materials/Car_Paint_gt_arrow.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 56eaa862e692a2d40aee9fcd3284bc70' -> (Import Result ID: '40d1f1157870f19748a9a4987ef68076') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=b52250b7f02c9411a04b109f85e76b42 DependenciesID=a6bfea95608ef4015b1dde1b6322a3be StaticDependenciesID=d6efe0f52b370e9254780cb0c63051e5 
+Refreshing native plugins compatible for Editor in 4.79 ms, found 3 plugins.
+Asset Pipeline Refresh (id=8a488d720d63b68489ea3c607fc11f52): Total: 0.026 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: d3c97276948f46049a9bdfca060898ac - Path: Assets/HighwayRacer/Generated/Materials/Car_Stripe_gt_arrow.mat' with importer (NativeFormatImporter)
+Imported 'GUID: d3c97276948f46049a9bdfca060898ac' -> (Import Result ID: 'beef35c7297ce77d770ae40d412c4deb') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=41ccf100b83e4013f741531a8f9d3e95 DependenciesID=717532fad0468f91c2a4aef128ce43d4 StaticDependenciesID=5cbd0ca3ad94eaa6f1d185870245d2e0 
+Refreshing native plugins compatible for Editor in 4.62 ms, found 3 plugins.
+Asset Pipeline Refresh (id=5cbee1b81c567ac449067cd5e6b9a26b): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 213f0fa25b9ba654fb52a31c9cb7f959 - Path: Assets/HighwayRacer/Generated/Materials/Car_Rim_gt_arrow.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 213f0fa25b9ba654fb52a31c9cb7f959' -> (Import Result ID: 'e32b4f0c6fd8d55f858df5a321bc89ea') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=73652f29ab9c4579af9c13afacf945ef DependenciesID=696c711d54982905a050e161102a4325 StaticDependenciesID=ac3694db694164981bde9836ac469e8d 
+Refreshing native plugins compatible for Editor in 5.08 ms, found 3 plugins.
+Asset Pipeline Refresh (id=949a1a596ac85d44da0fd858f137207f): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 55447ce7fbea6a74f979135e459f1adb - Path: Assets/HighwayRacer/Generated/Materials/Car_Caliper_gt_arrow.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 55447ce7fbea6a74f979135e459f1adb' -> (Import Result ID: '660a7869d829d2e4732b75782fc11eec') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=4b882794d0f27d69144dc6cc623253ce DependenciesID=62d6aa57e48eeaf22baa0f073f0bcf81 StaticDependenciesID=46ec40d20d0b76149e9ac61708122431 
+Refreshing native plugins compatible for Editor in 4.75 ms, found 3 plugins.
+Asset Pipeline Refresh (id=31945baa52e2a744aaa562ecc6245a23): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 9f370d79fdd573a45aa963a39faea4f4 - Path: Assets/HighwayRacer/Generated/Materials/Car_Underglow_gt_arrow.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 9f370d79fdd573a45aa963a39faea4f4' -> (Import Result ID: '9e551e9f2549b635953905740fdff679') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=7ddb1966bb901b64f39b4bd75291f93a DependenciesID=fa0fc0c07fdc9c494865ee98276221fd StaticDependenciesID=ed16707d04d22b33cfd47caf1ff4559b 
+Refreshing native plugins compatible for Editor in 4.99 ms, found 3 plugins.
+Asset Pipeline Refresh (id=714f970d3dd730749ab3aacbba9f83d9): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 01576bdac2c85bd4a82b70b84958645e - Path: Assets/HighwayRacer/Generated/Prefabs/CarModel_gt_arrow.prefab' with importer (PrefabImporter)
+Imported 'GUID: 01576bdac2c85bd4a82b70b84958645e' -> (Import Result ID: '680318491e2954f4920d1d1428ef8d4f') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=42f5066b5a82d96847eceb0567022440 DependenciesID=d6238dfc37790b30d865327d520acbb2 StaticDependenciesID=7a9af036abb6a9c86642af91ec440f99 
+Refreshing native plugins compatible for Editor in 4.74 ms, found 3 plugins.
+Asset Pipeline Refresh (id=f1176fa25d271d0488aac612601e8ae2): Total: 0.031 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 51f5cc264acee7047bd7de11a3ec90e1 - Path: Assets/HighwayRacer/Models/PhantomX.fbx' with importer (FBXImporter)
+Imported 'GUID: 51f5cc264acee7047bd7de11a3ec90e1' -> (Import Result ID: '0e06b8c6a1c9ab9bc227958307f28099') in 0.024 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=69f5ee00da082718f3b8c2ce092bb04a DependenciesID=5852bbbfe55868a52c8104776b5fc9e0 StaticDependenciesID=8c7b4627128da1052759e80ec7b687df 
+Refreshing native plugins compatible for Editor in 5.22 ms, found 3 plugins.
+Asset Pipeline Refresh (id=1368f8a478c4e0a4188cbe55f27b1db6): Total: 0.056 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: c83e9ed50d8616e448acf2f758bf60a2 - Path: Assets/HighwayRacer/Generated/Materials/Car_Paint_hyper_phantom.mat' with importer (NativeFormatImporter)
+Imported 'GUID: c83e9ed50d8616e448acf2f758bf60a2' -> (Import Result ID: '2f6baf2ee9ea7cdebfec6dccfb0e578a') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=df58e075f507eac04e39fd5e060600b0 DependenciesID=5a28e933f96f169a8fd70a5070ec3d30 StaticDependenciesID=80f2bdfd41673b0be2b588ac93ca559c 
+Refreshing native plugins compatible for Editor in 4.66 ms, found 3 plugins.
+Asset Pipeline Refresh (id=d03d4d9965bbb59438d20daa6b759945): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 892f3540446b2944ea92ed56c5ca9c00 - Path: Assets/HighwayRacer/Generated/Materials/Car_Stripe_hyper_phantom.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 892f3540446b2944ea92ed56c5ca9c00' -> (Import Result ID: '75e671e24db382c4153501cf6b7467cf') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=ccb921dee992395f7ac33118fd19b325 DependenciesID=aaebd9673ff24c3537798f9c10b53e71 StaticDependenciesID=19ce0e8016b37854b1dbc1f2f1334a25 
+Refreshing native plugins compatible for Editor in 5.00 ms, found 3 plugins.
+Asset Pipeline Refresh (id=0db9db7c0e5f68442a6f9b8f8a484ec8): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 88a2bf890a6aed54f93c6ee420f166b3 - Path: Assets/HighwayRacer/Generated/Materials/Car_Rim_hyper_phantom.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 88a2bf890a6aed54f93c6ee420f166b3' -> (Import Result ID: '3704504c68b091618976263d1a3a6614') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=ac13e502e391fd6c54841473d26e4643 DependenciesID=07f0948144b25859f47686db28c5ffeb StaticDependenciesID=dc27a22289805036d8558b0c90e20298 
+Refreshing native plugins compatible for Editor in 5.62 ms, found 3 plugins.
+Asset Pipeline Refresh (id=3dadeab32fbff8e4abcb7025bf632fe2): Total: 0.025 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Worker ready: AssetImportWorkerHW0 0
+Importing 'GUID: f51325618e53e3343a00b684bc0aed43 - Path: Assets/HighwayRacer/Generated/Materials/Car_Caliper_hyper_phantom.mat' with importer (NativeFormatImporter)
+Imported 'GUID: f51325618e53e3343a00b684bc0aed43' -> (Import Result ID: '5f1e3ec8af4e6e9e11f3ae86692df39e') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=846db5ad5ac4943192db0f91d7edc795 DependenciesID=9be2a524eb140bd574c8fbbfd8484d59 StaticDependenciesID=8352c498e379a6845c32312c82f06a9e 
+Refreshing native plugins compatible for Editor in 5.08 ms, found 3 plugins.
+Asset Pipeline Refresh (id=83060b6f809abad4ab2eb39a9ba86bf4): Total: 0.031 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: f1e2e3eb05aed0e48adddb72b21e5e3a - Path: Assets/HighwayRacer/Generated/Materials/Car_Underglow_hyper_phantom.mat' with importer (NativeFormatImporter)
+Imported 'GUID: f1e2e3eb05aed0e48adddb72b21e5e3a' -> (Import Result ID: '528eac1d135872eb98f6eddf6ce7beee') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=1d3bf0c22e15e420160937f207cf07ec DependenciesID=003cd2c462d8787947882490157f4aa0 StaticDependenciesID=310953730871dfb089326594eecc0a26 
+Refreshing native plugins compatible for Editor in 4.77 ms, found 3 plugins.
+Asset Pipeline Refresh (id=3b303f000c152434181a33e101a2695d): Total: 0.025 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 05b2af1ee3042f64a96244ed7858dc9f - Path: Assets/HighwayRacer/Generated/Prefabs/CarModel_hyper_phantom.prefab' with importer (PrefabImporter)
+Imported 'GUID: 05b2af1ee3042f64a96244ed7858dc9f' -> (Import Result ID: 'b753db143526f31c937ceef23bba2687') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b4a7837a6b50d9a2c2683fb2f22c8d82 DependenciesID=cbc15e43df07ec4b362236b81a4304dd StaticDependenciesID=8c98f5137f2e52f12ea8d0ccfea34f44 
+Refreshing native plugins compatible for Editor in 4.90 ms, found 3 plugins.
+Asset Pipeline Refresh (id=f738a9ab3008a8c44a32b501ee3a5210): Total: 0.030 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 0dfdb6bdfe57b654e948659b34aa3632 - Path: Assets/HighwayRacer/Generated/Car_hatch_kiwi.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 0dfdb6bdfe57b654e948659b34aa3632' -> (Import Result ID: '3a9e8eecef170e14b1c05ee3d58d5174') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=8c89bf7d139566548260b16d35f8af9e DependenciesID=8b5de84a11c34f839593421174abfc81 StaticDependenciesID=014db552a19ea7b05ffe08c8fa3e18fd 
+Refreshing native plugins compatible for Editor in 5.24 ms, found 3 plugins.
+Asset Pipeline Refresh (id=0067017e6540c824eb935dbff9229c7f): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: ebbb167e57564e145ba41c776645f84f - Path: Assets/HighwayRacer/Generated/Car_stylized_sedan.asset' with importer (NativeFormatImporter)
+Imported 'GUID: ebbb167e57564e145ba41c776645f84f' -> (Import Result ID: '0a0a82eb042df8fe5e75f6f18ce6e4f1') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=2ae094d3d68ea155a469f8adc86774bf DependenciesID=9b87dfc7a721f6ef25259a30665d0f20 StaticDependenciesID=ed7ae7f995e14ed2a761e39cd2e189ec 
+Refreshing native plugins compatible for Editor in 4.84 ms, found 3 plugins.
+Asset Pipeline Refresh (id=c688ac79eedd38a489c5782f8059ff9e): Total: 0.023 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: cea7b700dacab954f90dc17beda32ed1 - Path: Assets/HighwayRacer/Generated/Car_muscle_brute.asset' with importer (NativeFormatImporter)
+Imported 'GUID: cea7b700dacab954f90dc17beda32ed1' -> (Import Result ID: '56292fefd2075b13d5158c33eba804df') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=1c1079389e4147ba81ab7a14705e007c DependenciesID=f686ef6658b109da34e46d27a604cbd6 StaticDependenciesID=a25171e637fa56209a56c6e3692c1408 
+Refreshing native plugins compatible for Editor in 4.90 ms, found 3 plugins.
+Asset Pipeline Refresh (id=3d4e6964c1a3c0143bbbc28b71bef878): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 1ee6e9cc6b38e7e47b3b9dd7c08f326a - Path: Assets/HighwayRacer/Generated/Car_gt_arrow.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 1ee6e9cc6b38e7e47b3b9dd7c08f326a' -> (Import Result ID: '1c67ae19608b6194412482fe7cc6428e') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=1dcb20fd3cdfaae69c12b67f4d45382e DependenciesID=4ac0ec1498df68a4e66ca4d2db7ab98f StaticDependenciesID=b753d3a20d66cac672dd196fcb30d5e6 
+Refreshing native plugins compatible for Editor in 4.79 ms, found 3 plugins.
+Asset Pipeline Refresh (id=f4f848097a2a87e408ac78e6d2b3ec0e): Total: 0.027 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 7b55ecce210f083489f800318e6f5199 - Path: Assets/HighwayRacer/Generated/Car_hyper_phantom.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 7b55ecce210f083489f800318e6f5199' -> (Import Result ID: 'e712883761908d53c2302b6df7010817') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=dd79736669535f69fe359817ce04d41c DependenciesID=80c5ca9a1b3320cad695ba2e3233c1f9 StaticDependenciesID=a4d6bab6be31e6da4b972bfcfabd2629 
+Refreshing native plugins compatible for Editor in 4.72 ms, found 3 plugins.
+Asset Pipeline Refresh (id=f4d18ab744ab38a4b820654808ba0a8e): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 1e7875f49b3b3474986552d24ae8794b - Path: Assets/HighwayRacer/Generated/CarCatalog.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 1e7875f49b3b3474986552d24ae8794b' -> (Import Result ID: '6ae6c0e4869a37acddff7e6c4ff97a8b') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=b7d0aaf337357ef88791bddba1845227 DependenciesID=4f7bf738a34b9b594dd8561d6e874b9e StaticDependenciesID=48c2c2a9700bcf86a54d1f2146d04f6d 
+Refreshing native plugins compatible for Editor in 5.03 ms, found 3 plugins.
+Asset Pipeline Refresh (id=3f81c668b1cb8b742b372a2eca219dec): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: b80d86457b298e64ea502abbd7451e37 - Path: Assets/HighwayRacer/Generated/Prefabs/PlayerCar.prefab' with importer (PrefabImporter)
+Imported 'GUID: b80d86457b298e64ea502abbd7451e37' -> (Import Result ID: '20cd246932985e98fb221bf1cc377cbf') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e7ee0044a6af627912d22d977a064318 DependenciesID=e2a01ee3e923ee4e25301bf6603e8a68 StaticDependenciesID=b6fc0ef481e24ab8a76c342f54d8f761 
+Refreshing native plugins compatible for Editor in 4.66 ms, found 3 plugins.
+Asset Pipeline Refresh (id=1a372d8c92bed9e4ba2609581a2dcb73): Total: 0.025 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 5f2c7bb71ed286c4798e361f9c819684 - Path: Assets/HighwayRacer/Generated/Prefabs/Traffic_Sedan.prefab' with importer (PrefabImporter)
+Imported 'GUID: 5f2c7bb71ed286c4798e361f9c819684' -> (Import Result ID: '3ff5df2f861d880d6fab679d7fc38f28') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b778ab397a0895f7c65a7c938e74e455 DependenciesID=27204f3dbdd6a45319f984c5e4734328 StaticDependenciesID=5fa3c3f22c6210f13d05f7e85e520e9e 
+Refreshing native plugins compatible for Editor in 4.76 ms, found 3 plugins.
+Asset Pipeline Refresh (id=c814667e84298c641b0864a09700ae47): Total: 0.026 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 50e7fc4224e0fe34186434e85630b25f - Path: Assets/HighwayRacer/Generated/Prefabs/Traffic_Sports.prefab' with importer (PrefabImporter)
+Imported 'GUID: 50e7fc4224e0fe34186434e85630b25f' -> (Import Result ID: 'a77f6395ff7dcb50a7857bd1a896ce26') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2087b22b6365484893f6f9ed87fec762 DependenciesID=272be67fa6c5920defd69875d5a1eae7 StaticDependenciesID=f592653e8b4aa6aeab897bb5d6655cab 
+Refreshing native plugins compatible for Editor in 4.76 ms, found 3 plugins.
+Asset Pipeline Refresh (id=2223ae26c1310b544bb7bfd449bb3a51): Total: 0.026 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 6bdc73d945a839d49b8e8f5786687d20 - Path: Assets/HighwayRacer/Generated/Prefabs/Traffic_SUV.prefab' with importer (PrefabImporter)
+Imported 'GUID: 6bdc73d945a839d49b8e8f5786687d20' -> (Import Result ID: '251038f4ff19cb9102a225614d4ce459') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=56132168af24d9e7850a9199fc2f4652 DependenciesID=c9990f603ec0c171dd56d83c702410b3 StaticDependenciesID=2651180ffa9cad372475a8decc855356 
+Refreshing native plugins compatible for Editor in 4.67 ms, found 3 plugins.
+Asset Pipeline Refresh (id=3b9fc0bb688822d478ea703b21203513): Total: 0.025 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 639b56e6becef1b42b9da7b5f2cc04ea - Path: Assets/HighwayRacer/Generated/Prefabs/Traffic_Van.prefab' with importer (PrefabImporter)
+Imported 'GUID: 639b56e6becef1b42b9da7b5f2cc04ea' -> (Import Result ID: 'dbef280a0a471ec73f752947f01c614f') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0456b38a3c3b9fa76d3e34ce1edc0e50 DependenciesID=a6479ba2c623bbdc4176ef430d002009 StaticDependenciesID=a7614880028cae6688523e53286d0189 
+Refreshing native plugins compatible for Editor in 4.77 ms, found 3 plugins.
+Asset Pipeline Refresh (id=875ac87c20e26e842842cc2a4a4f3176): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 1c2cae65f135c8b4aaf5332f8cacb512 - Path: Assets/HighwayRacer/Generated/Prefabs/Traffic_Truck.prefab' with importer (PrefabImporter)
+Imported 'GUID: 1c2cae65f135c8b4aaf5332f8cacb512' -> (Import Result ID: '7d93b662b35eb103bc4a293635bdcd30') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=042e3e022699eb16b2e5b7e2dddd07c6 DependenciesID=42939e4111c0ffdbafaeec68430844e9 StaticDependenciesID=120b90d57f84eba6f2a781eb72af8ee0 
+Refreshing native plugins compatible for Editor in 4.95 ms, found 3 plugins.
+Asset Pipeline Refresh (id=7713732497cf7234da40cfb9f2f2b08e): Total: 0.027 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 8fa023741aed9f341b0daf5976c3ab7c - Path: Assets/HighwayRacer/Generated/Prefabs/Police_Cruiser.prefab' with importer (PrefabImporter)
+Imported 'GUID: 8fa023741aed9f341b0daf5976c3ab7c' -> (Import Result ID: 'ce74acbda14131d5cb1d8f61e01905f4') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=91571c4239aea4e62d186a4c778d19d8 DependenciesID=60f5f713c5e724333fd0e5805438b2be StaticDependenciesID=77797415a21a640dc4c3f28c2eac20de 
+Refreshing native plugins compatible for Editor in 4.98 ms, found 3 plugins.
+Asset Pipeline Refresh (id=656c45f3f1b7d58458269cefd7c7f712): Total: 0.027 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 1cfba2ac9c9f64043ba51a7b72418840 - Path: Assets/HighwayRacer/Generated/Prefabs/Police_Interceptor.prefab' with importer (PrefabImporter)
+Imported 'GUID: 1cfba2ac9c9f64043ba51a7b72418840' -> (Import Result ID: 'd99e03aa0b9977c87c2aa25fdb324bad') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=78c6d28d25d0a70413ecccfe3e5e8466 DependenciesID=e88e04898af703127ab0f22f9cd19cd0 StaticDependenciesID=50aa3341c3a35bbae90a7f34cb7bbf3f 
+Refreshing native plugins compatible for Editor in 4.71 ms, found 3 plugins.
+Asset Pipeline Refresh (id=85e9827ed148b9449999e711f4e71f19): Total: 0.026 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: b8c79404798caf74cad1b3d6b262c9f8 - Path: Assets/HighwayRacer/Generated/Meshes/Police_SUV_Body.asset' with importer (NativeFormatImporter)
+Imported 'GUID: b8c79404798caf74cad1b3d6b262c9f8' -> (Import Result ID: '3e9ff6879f6eb0368590e9593477924a') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=df54d403c7080c297d586367f2a2dbfb DependenciesID=562073a016936f5043f068789f19ad8e StaticDependenciesID=781f2ba0f10987b19fe5c7d4d4e8bac6 
+Refreshing native plugins compatible for Editor in 4.77 ms, found 3 plugins.
+Asset Pipeline Refresh (id=bd7c2376dae84984797ee2af32de7d28): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 9b0f3c6e580ea904890c55bb1a6c0ef3 - Path: Assets/HighwayRacer/Generated/Prefabs/Police_SUV.prefab' with importer (PrefabImporter)
+Imported 'GUID: 9b0f3c6e580ea904890c55bb1a6c0ef3' -> (Import Result ID: '718f4a71ef6c1a991f301f607601bf38') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9c6716b39d46b44b62c0e95a76719b65 DependenciesID=91083198971145601f35291eb3dc74ff StaticDependenciesID=77446e7ec2681bd616d50867153f56b6 
+Refreshing native plugins compatible for Editor in 4.97 ms, found 3 plugins.
+Asset Pipeline Refresh (id=9e6968099fcfbf548bedd66eedbc6492): Total: 0.033 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: a906ea640cfde27418256ed807c16e4f - Path: Assets/HighwayRacer/Generated/Meshes/Wheel_0.38_0.30.asset' with importer (NativeFormatImporter)
+Imported 'GUID: a906ea640cfde27418256ed807c16e4f' -> (Import Result ID: 'cfb5d974bb3b730d9181fadac0443a53') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=1817b2ec6e793c07f39b677504d72f6f DependenciesID=889539d6fcf50a278a4036d1ace092a3 StaticDependenciesID=051bdb90768391e6cacceee900b887bb 
+Refreshing native plugins compatible for Editor in 4.86 ms, found 3 plugins.
+Asset Pipeline Refresh (id=634a29421f477134e971c8d548c2d849): Total: 0.026 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: dd554980e8f3a9f4bb0677f7840a1c07 - Path: Assets/HighwayRacer/Generated/Meshes/Police_Van_Body.asset' with importer (NativeFormatImporter)
+Imported 'GUID: dd554980e8f3a9f4bb0677f7840a1c07' -> (Import Result ID: '491eab1d16a182026d3f27e618ee1ada') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=0d65f7d3455c5923cb6d1200b2ddc7b1 DependenciesID=d197d7774deef014d3f10d01997bbb2f StaticDependenciesID=6e16dac070aa3f25706d5a8aea90120b 
+Refreshing native plugins compatible for Editor in 5.35 ms, found 3 plugins.
+Asset Pipeline Refresh (id=ce81573f8a2e0c74a9e11b69618cb2a6): Total: 0.025 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 5f005d10dee733d43bd55f7038d4c5d7 - Path: Assets/HighwayRacer/Generated/Prefabs/Police_Van.prefab' with importer (PrefabImporter)
+Imported 'GUID: 5f005d10dee733d43bd55f7038d4c5d7' -> (Import Result ID: '9ad9b0fecf5b2ae64460c98c3f20163d') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3fdb5b335cfdcce7637f563f638c8feb DependenciesID=9932ccc2b69636ecc11444e8a03473f4 StaticDependenciesID=b621607a94e7b7355b621a4c504c5edf 
+Refreshing native plugins compatible for Editor in 5.20 ms, found 3 plugins.
+Asset Pipeline Refresh (id=ad08d9b96b8a3164db71f34bd8f25fc0): Total: 0.033 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=90b7660912cfddf41850159a33d2973b): Total: 0.010 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=f95ca42b3dd914040ba61fe95b6b7e60): Total: 0.010 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=3e4485df37ddbde4f9f0fccfb1845d69): Total: 0.010 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: ab25a977f0ef54941acfa55b821c6b76 - Path: Assets/HighwayRacer/Generated/Prefabs/RoadSegment.prefab' with importer (PrefabImporter)
+Imported 'GUID: ab25a977f0ef54941acfa55b821c6b76' -> (Import Result ID: '66660b56e4be72fab9cbf9eb1fc312a9') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1e37ab51b9d284492a30c3960389dc30 DependenciesID=da18edea1db3551e28a20ade4652a675 StaticDependenciesID=1752a9dcf7952624fc3111136bb7055a 
+Refreshing native plugins compatible for Editor in 4.75 ms, found 3 plugins.
+Asset Pipeline Refresh (id=7f785cec3d5fc9f478975b53c82cf1f6): Total: 0.025 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=fd1890706c17526468f46b63ffa1f9f0): Total: 0.010 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=e13ebf8d01c62d24b9e89273ae04b782): Total: 0.010 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: c313f9f43e4291f4ba7212a5e00ac88d - Path: Assets/HighwayRacer/Generated/Prefabs/TunnelSegment.prefab' with importer (PrefabImporter)
+Imported 'GUID: c313f9f43e4291f4ba7212a5e00ac88d' -> (Import Result ID: 'd480770b9d6d694281ba03dd97fe1c2a') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=d3bd44bb6f6b00c5e437670121495d1b DependenciesID=2a69e9dc53a215821de42da8a4f1b627 StaticDependenciesID=f4e3ebb46aaf178eae207b509e7ed196 
+Refreshing native plugins compatible for Editor in 4.76 ms, found 3 plugins.
+Asset Pipeline Refresh (id=492b0f4a00445fa4ca30a0f0fc832ebe): Total: 0.028 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: dd4009ee159efdc49ba8d5691d812539 - Path: Assets/HighwayRacer/Generated/Prefabs/TunnelPortal.prefab' with importer (PrefabImporter)
+Imported 'GUID: dd4009ee159efdc49ba8d5691d812539' -> (Import Result ID: '9d017ce00f0f531d907c7d72dd51335d') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=f3652c9be1a8cecca38e495bd8c7f813 DependenciesID=34b62fe88050969257652680a62dfcfa StaticDependenciesID=c2d51f3e202738b676373de67a16c8dc 
+Refreshing native plugins compatible for Editor in 5.00 ms, found 3 plugins.
+Asset Pipeline Refresh (id=a89bbf4c1fa560c49bea436948fcf051): Total: 0.023 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 0095195b284979146affc762599626e2 - Path: Assets/HighwayRacer/Generated/Prefabs/Overpass.prefab' with importer (PrefabImporter)
+Imported 'GUID: 0095195b284979146affc762599626e2' -> (Import Result ID: '691eaf9d5682f73f33e2ebb69e7b79a2') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=6a2447729f500aa7e5f0955daeb0f9fe DependenciesID=7ddacf1c1c2b4f16a26aaf7e25577f3d StaticDependenciesID=80093802d288582a1cea7d8ffac4ebcf 
+Refreshing native plugins compatible for Editor in 4.64 ms, found 3 plugins.
+Asset Pipeline Refresh (id=32d187f1660b64742b4f723f6eae2066): Total: 0.023 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: c459a8c0be06d4946a587b4719ac0214 - Path: Assets/HighwayRacer/Generated/Prefabs/Billboard.prefab' with importer (PrefabImporter)
+Imported 'GUID: c459a8c0be06d4946a587b4719ac0214' -> (Import Result ID: '04c8751a8d85be86c22b7716fe7f2d4d') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=9db0b8c782b0599f7ecf63b7a730c15b DependenciesID=76920c64af640efd7170337a5d80f0fd StaticDependenciesID=4f673d76bfd4e60c36ee685964726380 
+Refreshing native plugins compatible for Editor in 4.54 ms, found 3 plugins.
+Asset Pipeline Refresh (id=a57d85dfbbada334f95adc147ea1f926): Total: 0.022 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 7ebfec0e37d137547bafacf32f1e7299 - Path: Assets/HighwayRacer/Generated/Materials/House_Wall.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 7ebfec0e37d137547bafacf32f1e7299' -> (Import Result ID: 'be96e59d86d6211341304704e7f29529') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=192e7da88a2011f65184eb92208bcefb DependenciesID=cbdad9a552f10b33900f104f5dbcfd24 StaticDependenciesID=596e953aeee0cc6ebe8c3c6c5914ab8e 
+Refreshing native plugins compatible for Editor in 4.65 ms, found 3 plugins.
+Asset Pipeline Refresh (id=ac083fcfe90d4164192d56fa3a9c171a): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: a047e4a623df7e644853c25e51865b65 - Path: Assets/HighwayRacer/Generated/Materials/House_Roof.mat' with importer (NativeFormatImporter)
+Imported 'GUID: a047e4a623df7e644853c25e51865b65' -> (Import Result ID: '4c9d1f44ed698294a1c1a5eb75732ed7') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=1cb04f2d8eb684510a1ca269ac72ba7f DependenciesID=47474d6b7b032bb0f42692677a0eefbd StaticDependenciesID=f9941857f6de0829089cf85890db7147 
+Refreshing native plugins compatible for Editor in 4.76 ms, found 3 plugins.
+Asset Pipeline Refresh (id=4a0bf1abe420bf943a59af6f8f2426a9): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 2890665f7e8cc6e469cf1ed045b3dc6d - Path: Assets/HighwayRacer/Generated/Materials/Window_Dark.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 2890665f7e8cc6e469cf1ed045b3dc6d' -> (Import Result ID: 'cc02ec4263b65b9155986a9b4dfd8f3e') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=36b4824b9c153400df005dd1dbddb001 DependenciesID=9596b71a74b00f5ec7805b8e459c6765 StaticDependenciesID=09f0644431b58ebb4a4bdb19e471616e 
+Refreshing native plugins compatible for Editor in 4.58 ms, found 3 plugins.
+Asset Pipeline Refresh (id=c531c151af38b3e4cb23f2d2d0345768): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 830e4cd390f853f49a2d0f67efcbcd47 - Path: Assets/HighwayRacer/Generated/Materials/Window_Lit.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 830e4cd390f853f49a2d0f67efcbcd47' -> (Import Result ID: '54a5020ccdad145bb130efc73ba87a9f') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=590464a4e9ac2c23c6a10f61e8342fe6 DependenciesID=6c1893c4cd4e7a8a2e76aded5fcb1cd1 StaticDependenciesID=01eee68386c5466e04afca35ef5503a9 
+Refreshing native plugins compatible for Editor in 4.66 ms, found 3 plugins.
+Asset Pipeline Refresh (id=046ce25ff1cd9fd45aec37a44c884146): Total: 0.023 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 41db29c9d0f474c45b58fda7283ccbc7 - Path: Assets/HighwayRacer/Generated/Materials/House_Door.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 41db29c9d0f474c45b58fda7283ccbc7' -> (Import Result ID: '8cf7803f22fe8e86a8ac70d9d0b23d73') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=7267b5389760ad409602c9152f34835e DependenciesID=beafbdbb869cbc8bec08bcf9a87a2018 StaticDependenciesID=09f8879527ecb43f541af5ecd8b0ff4a 
+Refreshing native plugins compatible for Editor in 4.69 ms, found 3 plugins.
+Asset Pipeline Refresh (id=2606cf596d06953469860d9cbe820c64): Total: 0.023 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: bfd0332abfa4f214793a85739291456f - Path: Assets/HighwayRacer/Generated/Materials/Tree_Foliage.mat' with importer (NativeFormatImporter)
+Imported 'GUID: bfd0332abfa4f214793a85739291456f' -> (Import Result ID: '21add95dc4f586463cd5e84933b0da1a') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=56190d40e3535644e2aacf7abaf4a56e DependenciesID=69e5f30d2315f3d7a0b8aeabdc17b392 StaticDependenciesID=cd476f2d5e189191ca0ce3af0decdb12 
+Refreshing native plugins compatible for Editor in 4.84 ms, found 3 plugins.
+Asset Pipeline Refresh (id=ce8c927c156dedf49b633db399f7034d): Total: 0.023 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 296ced1626cea7e44a9621a49a3eaf0f - Path: Assets/HighwayRacer/Generated/Materials/Tree_Trunk.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 296ced1626cea7e44a9621a49a3eaf0f' -> (Import Result ID: '7a3668c6a21c30fa513bb6ddffe5e4c6') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=680cadabdd75cfd1f4d7e8681d66ea9a DependenciesID=cd2e712fdf7ec9b283fea9c2ae825c95 StaticDependenciesID=fcbc07dfdd3ee94e85eeb9c5beb4a863 
+Refreshing native plugins compatible for Editor in 4.78 ms, found 3 plugins.
+Asset Pipeline Refresh (id=6ca9d3e06c42a5947ab7f7135f27a588): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 867409488f06bfb419abf31d33738436 - Path: Assets/HighwayRacer/Generated/Materials/Industrial_Hall.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 867409488f06bfb419abf31d33738436' -> (Import Result ID: 'f9ce48b6ab2fa8fc521b31d902a1a0d7') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=8da063a8958764f16f46f11301af5aae DependenciesID=116c08e30183c04643332397ae0678aa StaticDependenciesID=16b329d0edb924c82cc292ed689be787 
+Refreshing native plugins compatible for Editor in 4.71 ms, found 3 plugins.
+Asset Pipeline Refresh (id=40645028c78592340acde0ec588f20e8): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 85114153341b5ba4aa853ce5fc085c2a - Path: Assets/HighwayRacer/Generated/Materials/Hill.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 85114153341b5ba4aa853ce5fc085c2a' -> (Import Result ID: '1bd98e792ca3f153c797f14bc515b720') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=f4d8ff03def967dce142eb1dac5ede7d DependenciesID=6cd6e6867e58ce86bc8577a4cc3b64e0 StaticDependenciesID=457c76e31132a64cffd235556df223fb 
+Refreshing native plugins compatible for Editor in 4.64 ms, found 3 plugins.
+Asset Pipeline Refresh (id=30aa602091dc43c429b4c7c9b8613ae1): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 203df22670ce6484488dda6863d8c116 - Path: Assets/HighwayRacer/Generated/Materials/Turbine_White.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 203df22670ce6484488dda6863d8c116' -> (Import Result ID: '637ddd73bb47e115cc8160cbb5652633') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=2af7c6a2f434c33208f8ae276b4404ae DependenciesID=496ed373676611bb8424dc53d8fbd49f StaticDependenciesID=040185ed1a1bcf8bacc3dde958759ff8 
+Refreshing native plugins compatible for Editor in 4.69 ms, found 3 plugins.
+Asset Pipeline Refresh (id=11bcf81ce63be2145a5e057d4cd968e3): Total: 0.023 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 9faded0e2921fc14ea104569eb65a4da - Path: Assets/HighwayRacer/Generated/Materials/Canal_Water.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 9faded0e2921fc14ea104569eb65a4da' -> (Import Result ID: 'a0cbffef43ceb8ca7352c084064ee673') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=e0c5cbe9400dc4025fccfee45cde7dec DependenciesID=374edf91ea0bcfe04d2aca0793c0ed02 StaticDependenciesID=e9a6c167ce18f77429743308ca09f702 
+Refreshing native plugins compatible for Editor in 4.66 ms, found 3 plugins.
+Asset Pipeline Refresh (id=f8d1d0cfaa44d294197aafbe8f674c5a): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: ed4c763b09a4e3c46addfafa9c9a00a1 - Path: Assets/HighwayRacer/Generated/Materials/Ramp_Chevron_Yellow.mat' with importer (NativeFormatImporter)
+Imported 'GUID: ed4c763b09a4e3c46addfafa9c9a00a1' -> (Import Result ID: 'e19b377643b2433d86b853d529a4ceab') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=7784b035fe716b57407f0f1e751bcc9d DependenciesID=48c32d18fc1b194a080bef237a299e24 StaticDependenciesID=eb355f1f8d7aaffe947bb4641d66baed 
+Refreshing native plugins compatible for Editor in 4.97 ms, found 3 plugins.
+Asset Pipeline Refresh (id=d1da7b2e64a38344394ec4e174c8ed77): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 42efe74101b6026428894578ad61d5a2 - Path: Assets/HighwayRacer/Generated/Materials/Ramp_Chevron_Black.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 42efe74101b6026428894578ad61d5a2' -> (Import Result ID: 'e33ee87934c3ea884f988b71061ed0a7') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=f955f82fe1242cfb7fcde63fe9232e2b DependenciesID=01084173b5af41a47442a736c94b2b13 StaticDependenciesID=fa20973823ec2ae3b18707c84954feae 
+Refreshing native plugins compatible for Editor in 4.61 ms, found 3 plugins.
+Asset Pipeline Refresh (id=cd94dba4ad793c149a578b67705229d4): Total: 0.023 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 650ea7354ba81104ab74fc4caaa741cb - Path: Assets/HighwayRacer/Generated/Materials/House_Hedge.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 650ea7354ba81104ab74fc4caaa741cb' -> (Import Result ID: 'b4bc867eba29ef7816d52222894f7d81') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=eb7c1f1ab7b86f400088fad4e0054b3f DependenciesID=119db3ff28e2298046b2c3a072eaa7a6 StaticDependenciesID=ead16d6f574c0d81bbd1c6129af0519c 
+Refreshing native plugins compatible for Editor in 4.63 ms, found 3 plugins.
+Asset Pipeline Refresh (id=c1a63516a349cd74abce5d5d89b92f66): Total: 0.023 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: da222b6b09a5ec249ba4465cafe3161f - Path: Assets/HighwayRacer/Generated/Materials/Industrial_Tank.mat' with importer (NativeFormatImporter)
+Imported 'GUID: da222b6b09a5ec249ba4465cafe3161f' -> (Import Result ID: '7276a9013b953bcdf0c5c622692a4bde') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=041af121fc4c5b4dfbd759f6e21d6241 DependenciesID=b63b49e7d5376de94460e31fa4958e34 StaticDependenciesID=82883f35367d0bb4ec44e31bf093bc48 
+Refreshing native plugins compatible for Editor in 4.65 ms, found 3 plugins.
+Asset Pipeline Refresh (id=399d1dc8448db4b44bbf668bf2b7f9ea): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: c6caeabd0ee979541953e737b366ff3d - Path: Assets/HighwayRacer/Generated/Meshes/House_A_Walls.asset' with importer (NativeFormatImporter)
+Imported 'GUID: c6caeabd0ee979541953e737b366ff3d' -> (Import Result ID: '3d809ed717352d050269e2563343632e') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=4090f0b8439dcd3d56603e6410c7df93 DependenciesID=da8c72bb91747017a6807a7804bab572 StaticDependenciesID=065dbfbe548169e438d29d805967102c 
+Refreshing native plugins compatible for Editor in 5.79 ms, found 3 plugins.
+Asset Pipeline Refresh (id=cc462380ff0fa894b8cc27cb8757421e): Total: 0.025 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: c8862e44bdc390849a3c7c5cb60712cd - Path: Assets/HighwayRacer/Generated/Meshes/House_A_Roof.asset' with importer (NativeFormatImporter)
+Imported 'GUID: c8862e44bdc390849a3c7c5cb60712cd' -> (Import Result ID: '77842e5536836189705ca5cca7192baf') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=45ea54215d4bc5caa94d818f03fcd787 DependenciesID=dc45bc7574a9a1905f4d1b534a0d8a85 StaticDependenciesID=819a4fc7764b873c814ea8dcdbc8d362 
+Refreshing native plugins compatible for Editor in 4.75 ms, found 3 plugins.
+Asset Pipeline Refresh (id=6a76ca90d9d8f4a428ae06433d60dd4a): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 53cdda23820347f42a66fa5e78bc6801 - Path: Assets/HighwayRacer/Generated/Meshes/House_A_Open.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 53cdda23820347f42a66fa5e78bc6801' -> (Import Result ID: '474c4e7faf428270dd9b2c0e754bbf7a') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=4fd6719907b93fe413376e70c7a6aa40 DependenciesID=5a8ee0fcbeb45fa031f1aa4655cf6356 StaticDependenciesID=720f37e50a580a2b2a7e0e1ffcf4e642 
+Refreshing native plugins compatible for Editor in 5.04 ms, found 3 plugins.
+Asset Pipeline Refresh (id=5f1d88614897dc248ac51a687323f8bd): Total: 0.026 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 0e933a648dd4a6946a798c5c61510df3 - Path: Assets/HighwayRacer/Generated/Meshes/House_B_Walls.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 0e933a648dd4a6946a798c5c61510df3' -> (Import Result ID: '4833ae706c45697d7bb6c8ad6d466c23') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=c9ec71dc491487e1db7667b7d74177f5 DependenciesID=212fdc08cb2878fa033d4c363049a4ab StaticDependenciesID=e4eb986d293586a3d2811eda11dec009 
+Refreshing native plugins compatible for Editor in 4.70 ms, found 3 plugins.
+Asset Pipeline Refresh (id=050ed00824c68bd4284380abd73dec78): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 11723e4521d15224c9f48a8da60dacb1 - Path: Assets/HighwayRacer/Generated/Meshes/House_B_Roof.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 11723e4521d15224c9f48a8da60dacb1' -> (Import Result ID: '17972d4bd87c85167bae5c5b20a1272d') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=421b92546d4bec23cc7f51ec4e3aa977 DependenciesID=47209feb670effe32fa51fe9fed33f10 StaticDependenciesID=03dab52486e78803f6e8145f38b65946 
+Refreshing native plugins compatible for Editor in 4.58 ms, found 3 plugins.
+Asset Pipeline Refresh (id=61904c8af30765a49ad8084956cc84bc): Total: 0.023 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 8288ca6845d136748abb3e8cbc6edcfd - Path: Assets/HighwayRacer/Generated/Meshes/House_B_Open.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 8288ca6845d136748abb3e8cbc6edcfd' -> (Import Result ID: '76516c9afa6a9ec321f91123c5e2010f') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=c02008a37654573e69732428a81e4cfa DependenciesID=bf95d7618ba05f50153bb75dde95a985 StaticDependenciesID=774ce2e999e57ca1f778889f1701157d 
+Refreshing native plugins compatible for Editor in 5.60 ms, found 3 plugins.
+Asset Pipeline Refresh (id=a1b6325402037404aaa8f959931845c2): Total: 0.025 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: f6cd3365b4720f744999f304ba8e9cf1 - Path: Assets/HighwayRacer/Generated/Meshes/House_C_Walls.asset' with importer (NativeFormatImporter)
+Imported 'GUID: f6cd3365b4720f744999f304ba8e9cf1' -> (Import Result ID: '98e1573fd3c6afe5a6be537d421d4ced') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=ce5e77512ae68a84afb988a077e7decd DependenciesID=d2d9b70bfc4f5619a3c5c741027ee287 StaticDependenciesID=0614cb2ee512c07f57e876ce9724cf6a 
+Refreshing native plugins compatible for Editor in 4.65 ms, found 3 plugins.
+Asset Pipeline Refresh (id=b990fc4d3de3dcf41ab784d22ddade18): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 9773a978286aa3d4f87fe7609358b9ca - Path: Assets/HighwayRacer/Generated/Meshes/House_C_Roof.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 9773a978286aa3d4f87fe7609358b9ca' -> (Import Result ID: '1a70cd1e024be6fd6a22ccdf459604ec') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=2e4b2c8446a8fbb236d3a2f4f2e87e4d DependenciesID=2cbb76328c7e71c45243cba007d59f4a StaticDependenciesID=4687adcdea63ae6c662813f8e27e4002 
+Refreshing native plugins compatible for Editor in 4.61 ms, found 3 plugins.
+Asset Pipeline Refresh (id=6c9e5d3fb1495dd48bd5d86029fc0648): Total: 0.026 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 5fe7481127f5285429afad4f96432e70 - Path: Assets/HighwayRacer/Generated/Meshes/House_C_Glass.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 5fe7481127f5285429afad4f96432e70' -> (Import Result ID: 'a8615dcb1f22e51ccd9b5155724b8a45') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=64897ba18402acb2e2c41fa8d455bee2 DependenciesID=6f4618e0a4fdc1e33936a1935ef7d3c8 StaticDependenciesID=482e70599af04f93e93c85c707494f08 
+Refreshing native plugins compatible for Editor in 4.62 ms, found 3 plugins.
+Asset Pipeline Refresh (id=75e23781a9ae0e548a61fe266405d323): Total: 0.023 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: b95bb13df14919d41a05a64fe60cfdea - Path: Assets/HighwayRacer/Generated/Meshes/House_Fence.asset' with importer (NativeFormatImporter)
+Imported 'GUID: b95bb13df14919d41a05a64fe60cfdea' -> (Import Result ID: 'f3a26be1a48fef3c288d096040f96897') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=8317445b7e68d737106a8d3a6b988550 DependenciesID=9ff3568199cb61e4b9e49b23d99926fb StaticDependenciesID=d810f31ea47c0fe4cc92a165a75bd33c 
+Refreshing native plugins compatible for Editor in 4.78 ms, found 3 plugins.
+Asset Pipeline Refresh (id=36d30bc16081c2c45a518b7257baabe3): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 4b6cfcff06f762e44808a0d5c469db58 - Path: Assets/HighwayRacer/Generated/Prefabs/House.prefab' with importer (PrefabImporter)
+Imported 'GUID: 4b6cfcff06f762e44808a0d5c469db58' -> (Import Result ID: 'fab895bc218213607c9b1098d046fa0f') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d230e6fb6c172cc5bbed7c78656ea483 DependenciesID=090f4424c320cf57c748f6a8b88acc10 StaticDependenciesID=880b4d4c523aeb348df86ba7e1f14679 
+Refreshing native plugins compatible for Editor in 4.94 ms, found 3 plugins.
+Asset Pipeline Refresh (id=86842adb51ce21e4ca24ab9576a7e38f): Total: 0.031 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: ec7df175d838a4d498b83a3f581e4c29 - Path: Assets/HighwayRacer/Generated/Meshes/Tree_Trunk.asset' with importer (NativeFormatImporter)
+Imported 'GUID: ec7df175d838a4d498b83a3f581e4c29' -> (Import Result ID: '4f15e8adf9518b83652a25518252aeca') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=c94be5b11fc74e28c10eabf5fb87fe1c DependenciesID=90cc716ba592f6476516273c6a7890be StaticDependenciesID=45a496b9b7eb73432656955a2f7ccddb 
+Refreshing native plugins compatible for Editor in 4.76 ms, found 3 plugins.
+Asset Pipeline Refresh (id=4d9ff02bdc609864b95d36cce936f599): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 8c17e6f362b1ad74b9e52b7fb27c939b - Path: Assets/HighwayRacer/Generated/Meshes/Tree_Pine.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 8c17e6f362b1ad74b9e52b7fb27c939b' -> (Import Result ID: 'e698516aed7660c6bc3e6adf0509ef97') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=b00726b26ad2c7c89facb5866bf85d1c DependenciesID=27e6670e4a02f49bf83d458884a4d668 StaticDependenciesID=d0c1cb8b22535d2b49e499c203fb74c5 
+Refreshing native plugins compatible for Editor in 4.87 ms, found 3 plugins.
+Asset Pipeline Refresh (id=9c6ce5b863102e245bf69c1e9cc79960): Total: 0.023 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: ad0e1e60aaeb3ee4c9498ca363784047 - Path: Assets/HighwayRacer/Generated/Meshes/Tree_TallPine.asset' with importer (NativeFormatImporter)
+Imported 'GUID: ad0e1e60aaeb3ee4c9498ca363784047' -> (Import Result ID: 'ba94dec65024e17020d0adb8e3fbe773') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=246cd1a8ef86cc52333f7f0810854403 DependenciesID=499e8e14b54873eb44e313dde5902226 StaticDependenciesID=775a1975a7301af94a3f645327cc6920 
+Refreshing native plugins compatible for Editor in 4.79 ms, found 3 plugins.
+Asset Pipeline Refresh (id=8438b25198a02874b8418f3e188b0e4c): Total: 0.023 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 3bb342b7a50ab004fa29e2b719dcd1d9 - Path: Assets/HighwayRacer/Generated/Prefabs/Tree.prefab' with importer (PrefabImporter)
+Imported 'GUID: 3bb342b7a50ab004fa29e2b719dcd1d9' -> (Import Result ID: 'e4651cb6e60331756610c36c01e7d36c') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=60dea9d8094724c739183c3839afab22 DependenciesID=97e3c20d42e6c010c0b28d1be27ee595 StaticDependenciesID=fe1fd47f6e0d29c8e84ad52a147b4c2b 
+Refreshing native plugins compatible for Editor in 5.01 ms, found 3 plugins.
+Asset Pipeline Refresh (id=29d986117da8cbc499c698242b5c355f): Total: 0.034 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 6d52fa6ff1a01ed44a9de18726f94057 - Path: Assets/HighwayRacer/Generated/Meshes/Unit_Block_Bottom.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 6d52fa6ff1a01ed44a9de18726f94057' -> (Import Result ID: 'ae360566e95d5d753924ec3a0f312d93') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=021232c4983d069f8beb05572117bcbc DependenciesID=5fad6c03e103a5f2882812b95c864698 StaticDependenciesID=2b5998b7fe230fae83c63f1a5adef5f9 
+Refreshing native plugins compatible for Editor in 4.68 ms, found 3 plugins.
+Asset Pipeline Refresh (id=4d7b1b71c9ee3f44a920ad98504f1b58): Total: 0.025 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: d09eb87a7a01da5499019ae180063826 - Path: Assets/HighwayRacer/Generated/Meshes/Warehouse_RoofLights.asset' with importer (NativeFormatImporter)
+Imported 'GUID: d09eb87a7a01da5499019ae180063826' -> (Import Result ID: 'ab93fcace922d7aad7bdf9f8fae7afaa') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=bfa3a1d54fb8da66bd52a7b5c039fa01 DependenciesID=0b40ec5876f238779bc233e687ce7f22 StaticDependenciesID=430ab14816f142c4189151dea0adafa8 
+Refreshing native plugins compatible for Editor in 4.71 ms, found 3 plugins.
+Asset Pipeline Refresh (id=b7ab8a682f38e9d4281d26b90ade28aa): Total: 0.025 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 3cbafa2f1bb7f5247b5684506daa4e85 - Path: Assets/HighwayRacer/Generated/Meshes/Chimney.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 3cbafa2f1bb7f5247b5684506daa4e85' -> (Import Result ID: 'f06f7d36c0e2454bb8e168436e336c31') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=229e9ded73a8392a9bda40f02f2f1826 DependenciesID=990f2e8fb29956cd0158c45e0c616c07 StaticDependenciesID=62aa829314c3e1f32a59e2844fbff8ec 
+Refreshing native plugins compatible for Editor in 4.85 ms, found 3 plugins.
+Asset Pipeline Refresh (id=3775a9135ad6f8b4fb861066c27615c2): Total: 0.027 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: e4168c11023a51044b19dbdb5fa7eed3 - Path: Assets/HighwayRacer/Generated/Meshes/Tanks.asset' with importer (NativeFormatImporter)
+Imported 'GUID: e4168c11023a51044b19dbdb5fa7eed3' -> (Import Result ID: '770fc351f115c214d12cbaa982f4ec7b') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=a7f8ae2ce40f5fd7bf9cdea80d6c48b5 DependenciesID=e7fe72c6948a4a954f28dbf920c3bf25 StaticDependenciesID=0011b265c32b589bfdfa79e3f1031280 
+Refreshing native plugins compatible for Editor in 4.59 ms, found 3 plugins.
+Asset Pipeline Refresh (id=18dcb946b83000347addf5bb063f5e67): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 222d1664d7e89d34e87b48dc27b07702 - Path: Assets/HighwayRacer/Generated/Prefabs/Warehouse.prefab' with importer (PrefabImporter)
+Imported 'GUID: 222d1664d7e89d34e87b48dc27b07702' -> (Import Result ID: '7892f462c9df9462d5c6a919aeaa85f8') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c72947e7172cf9face234909006a522e DependenciesID=4ee55aa8034eac4c37a3e073d71e124a StaticDependenciesID=58afc1ba8c57b3406a3b7cd680f7bce8 
+Refreshing native plugins compatible for Editor in 4.81 ms, found 3 plugins.
+Asset Pipeline Refresh (id=7977ba3bbc3639040b38bebdf2dfbcc8): Total: 0.032 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 3eb0e654103029b4fb3c3455adc15574 - Path: Assets/HighwayRacer/Generated/Prefabs/Hill.prefab' with importer (PrefabImporter)
+Imported 'GUID: 3eb0e654103029b4fb3c3455adc15574' -> (Import Result ID: '306891bc42f83b26a36f92942571c80f') in 0.006 seconds [static dependencies only]. Details - ImportResultOutputID=75fcc47900ad3c0bfe3020eebfbfcb8a DependenciesID=2f2b550d4608a4ad874e4ba6ddd3bb80 StaticDependenciesID=6c3ddd9098e099e63fcc930a2787794e 
+Refreshing native plugins compatible for Editor in 4.69 ms, found 3 plugins.
+Asset Pipeline Refresh (id=9851cfbc4c46136448b682a02328711e): Total: 0.029 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 6536ca967cfddbe4a8cebc5e77b57559 - Path: Assets/HighwayRacer/Generated/Meshes/Turbine_Tower.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 6536ca967cfddbe4a8cebc5e77b57559' -> (Import Result ID: '1c3f13b6bf6848b53ec068776db68e66') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=17a501d21aa436f42f8938db2d0a2d93 DependenciesID=b876bf831ad86a87cac3bfcface6a941 StaticDependenciesID=ed2adee01971a708ffa0abbe38fd5b78 
+Refreshing native plugins compatible for Editor in 4.90 ms, found 3 plugins.
+Asset Pipeline Refresh (id=aa271a0b7fbfa1345b49ffdcd8ab9ff5): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 290390ed70fb2494dbb36848909be774 - Path: Assets/HighwayRacer/Generated/Meshes/Turbine_Hub.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 290390ed70fb2494dbb36848909be774' -> (Import Result ID: '748bb7b6b170699f5fc8322c7a71d257') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=b360179f240417ad663c0cb764804e62 DependenciesID=c5335ea1f428a5b61caf559b269cc8df StaticDependenciesID=b7c7636f9cec98e5898397bbb4eb277f 
+Refreshing native plugins compatible for Editor in 4.66 ms, found 3 plugins.
+Asset Pipeline Refresh (id=3bc49bbc339bddc48b2af6c4b4202e45): Total: 0.023 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: add8238a51802d24ab13164fb01f3c7c - Path: Assets/HighwayRacer/Generated/Meshes/Turbine_Blade.asset' with importer (NativeFormatImporter)
+Imported 'GUID: add8238a51802d24ab13164fb01f3c7c' -> (Import Result ID: '1aee5a0283e0b4563cc711840a2baeba') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=1ef584456f6879816009c1e8a803029c DependenciesID=1aeb439101e03fda9ba9eba7aa0ff654 StaticDependenciesID=ba0505557eee54365492ee8ea92982e2 
+Refreshing native plugins compatible for Editor in 4.57 ms, found 3 plugins.
+Asset Pipeline Refresh (id=45ea9cfdbaef9c94199636590c7c2220): Total: 0.023 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 0539df5cf1af51c42bbaf2069fa3b7af - Path: Assets/HighwayRacer/Generated/Prefabs/WindTurbine.prefab' with importer (PrefabImporter)
+Imported 'GUID: 0539df5cf1af51c42bbaf2069fa3b7af' -> (Import Result ID: 'a21606e7101557a600d2ad45e990f225') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2944053a7c3cb4e498d9364ffd7c4ec6 DependenciesID=6cb59a0f088b74b9e54d1622104d72cf StaticDependenciesID=c31cc13cfc682ca4c1b7055dcc71ed6c 
+Refreshing native plugins compatible for Editor in 4.61 ms, found 3 plugins.
+Asset Pipeline Refresh (id=1ff339948760f0142b315db49f480567): Total: 0.029 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 10fb498b974b0d344bdfed874c6ee0de - Path: Assets/HighwayRacer/Generated/Meshes/JumpRamp_0_20_Marks.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 10fb498b974b0d344bdfed874c6ee0de' -> (Import Result ID: 'c941841692dfa77df7c6d212438c2576') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=c75f6921b4cde26b40297ede96ce5c6e DependenciesID=8d0378b41ace282cb3670ac76480c676 StaticDependenciesID=ff4a079f834a820fad3fea6a5214a62c 
+Refreshing native plugins compatible for Editor in 4.57 ms, found 3 plugins.
+Asset Pipeline Refresh (id=e95812bdc45b23745891817794d393be): Total: 0.023 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 55cd3511e2d328b46bc0d45a8c1ba042 - Path: Assets/HighwayRacer/Generated/Meshes/JumpRamp_0_20_Barriers.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 55cd3511e2d328b46bc0d45a8c1ba042' -> (Import Result ID: '975d5968f43419344f058d5ce1907e65') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=a1c22aa644404f7247b8e11c4105dcee DependenciesID=2c30eee2acef99aee4cad3b81b4f0d43 StaticDependenciesID=3bdb47f1638a27e7722f5c10cb47f3d3 
+Refreshing native plugins compatible for Editor in 4.55 ms, found 3 plugins.
+Asset Pipeline Refresh (id=63f96f9b136ab0f41bb32b36bd263f58): Total: 0.023 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 24f8eb5de6ea2c0478630ede7ea92b09 - Path: Assets/HighwayRacer/Generated/Meshes/Jump_RampDeck.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 24f8eb5de6ea2c0478630ede7ea92b09' -> (Import Result ID: '02879c3a3227cb506c30f3e5ffac8d57') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=f2377aeb3c10c7b6a6a5a2b6c8c8ecb7 DependenciesID=0bf0187fc2bf75a4bcf0efd8bd220cd7 StaticDependenciesID=e9d38cca6f291f1a54b26f71404eeb69 
+Refreshing native plugins compatible for Editor in 4.78 ms, found 3 plugins.
+Asset Pipeline Refresh (id=d55d86756d61bd24a8f1fc95b391f2b1): Total: 0.023 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 60e30aaf5f0efac41ab87d0c5223f720 - Path: Assets/HighwayRacer/Generated/Meshes/Jump_RampMarks.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 60e30aaf5f0efac41ab87d0c5223f720' -> (Import Result ID: 'ce76bb20cb4dd88886ec4f1d554731c1') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=207d770ebe3fe38402854b640c3417dc DependenciesID=6f15a57a498599651dbe6b05c178521a StaticDependenciesID=6e4d4b358e2dbb2cd074aebc28eaf787 
+Refreshing native plugins compatible for Editor in 4.60 ms, found 3 plugins.
+Asset Pipeline Refresh (id=c839fcb4d211f54499ddc4d70a39fb17): Total: 0.022 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 23e10f8dfea29874183531edbfcfd550 - Path: Assets/HighwayRacer/Generated/Meshes/Jump_RampBarriers.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 23e10f8dfea29874183531edbfcfd550' -> (Import Result ID: '8f76b6f33411bf2bdf37da42922cfd49') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=f1313c8e7f36736f8170ce2f06697569 DependenciesID=a7a8d566ac1f8eeede559fef206fc467 StaticDependenciesID=e02e5500f7223ef5bfa5c7f793cb15d2 
+Refreshing native plugins compatible for Editor in 4.57 ms, found 3 plugins.
+Asset Pipeline Refresh (id=761b01774817f284eb20cfd72e823bf1): Total: 0.023 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 52d6f9efb17ed2945abd9a8528c1128a - Path: Assets/HighwayRacer/Generated/Meshes/Jump_GantryArrows.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 52d6f9efb17ed2945abd9a8528c1128a' -> (Import Result ID: 'c3dc94b193e7bb8b69ba68af3ab25d56') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=7a9a6e569ea9424babea3ccfb67b7df9 DependenciesID=ba81caeee494ca0542b448f750922607 StaticDependenciesID=56d1e74d9d080ce9971ae36a50f37f85 
+Refreshing native plugins compatible for Editor in 4.55 ms, found 3 plugins.
+Asset Pipeline Refresh (id=d695ce8aa1706d3488c11534dca0078d): Total: 0.022 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 950d026583aaf7542b864cd6a1e21375 - Path: Assets/HighwayRacer/Generated/Prefabs/JumpRamp.prefab' with importer (PrefabImporter)
+Imported 'GUID: 950d026583aaf7542b864cd6a1e21375' -> (Import Result ID: '51185b47a67a9945e3ddcff05ee57702') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ca334c281f591d0f2c0917f407aef103 DependenciesID=c7a10254e3941beb77edb8f29a3d9843 StaticDependenciesID=849445463db78c1edeffeb37e106734e 
+Refreshing native plugins compatible for Editor in 4.61 ms, found 3 plugins.
+Asset Pipeline Refresh (id=73c915d2ab0674743be8142385e48130): Total: 0.031 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 01531adab0dac024b91473d94e903caa - Path: Assets/HighwayRacer/Generated/Meshes/JumpGap_14_40_Marks.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 01531adab0dac024b91473d94e903caa' -> (Import Result ID: 'f46bcad1c0adf237c41f920779bcf1d5') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=b1ef02d82de1309c983fe6f232373606 DependenciesID=5fbd105aff978d6b9d35a6e7025dc135 StaticDependenciesID=b305060e80b0c81628f93b4133dcbe8d 
+Refreshing native plugins compatible for Editor in 4.73 ms, found 3 plugins.
+Asset Pipeline Refresh (id=172f81be3c94aee4ea11e929b02d6cb7): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: aa9e427a5d1cf8a4aafc80c09b54612a - Path: Assets/HighwayRacer/Generated/Meshes/JumpGap_14_40_Barriers.asset' with importer (NativeFormatImporter)
+Imported 'GUID: aa9e427a5d1cf8a4aafc80c09b54612a' -> (Import Result ID: 'f36d58a8f1e977faf2025e0067487de4') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=a648740db4866deaa59a70d490caa5d4 DependenciesID=14e3d7122a9b4e5666adda61513f89ea StaticDependenciesID=8ca172d547f5f505eba8430adf5bf588 
+Refreshing native plugins compatible for Editor in 4.80 ms, found 3 plugins.
+Asset Pipeline Refresh (id=8c6702bf58fa09e4796afc6a6e9857ca): Total: 0.023 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 695df8ada452ff748863d84399a9b63c - Path: Assets/HighwayRacer/Generated/Prefabs/JumpGap.prefab' with importer (PrefabImporter)
+Imported 'GUID: 695df8ada452ff748863d84399a9b63c' -> (Import Result ID: '9775db96fc93ded66b22efa4b4569e34') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4ed7465ac74c53f69833fd533693965f DependenciesID=6c3c7e4feafffd5766800e6f96a420ba StaticDependenciesID=c504acc4a54d880ab579725f54eb8d34 
+Refreshing native plugins compatible for Editor in 4.75 ms, found 3 plugins.
+Asset Pipeline Refresh (id=211c965b500b30042bb8d8a5560cb8af): Total: 0.030 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Unloading 1 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 467 unused Assets / (484.6 KB). Loaded Objects now: 6196.
+Memory consumption went from 333.7 MB to 333.2 MB.
+Total: 11.865700 ms (FindLiveObjects: 0.336800 ms CreateObjectMapping: 0.144600 ms MarkObjects: 10.886400 ms  DeleteObjects: 0.327100 ms)
+
+Refreshing native plugins compatible for Editor in 4.94 ms, found 3 plugins.
+Importing 'GUID: 408ae70f9cf980e4dbf71db84d57dd56 - Path: Assets/HighwayRacer/Generated/Materials/Glow_Neon_Cyan.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 408ae70f9cf980e4dbf71db84d57dd56' -> (Import Result ID: '0dc9ebcb331f720f279e3b9fe2ffb125') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=dd60225265999261b4dfe0a64c2b4592 DependenciesID=aadc8d7bc216deb957caa77839476474 StaticDependenciesID=1353c7a92b996e3a2d00cafc01bd58b1 
+Importing 'GUID: 5041806c68d354943b2a0ede1a6aace4 - Path: Assets/HighwayRacer/Generated/Materials/Glow_LampPool.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 5041806c68d354943b2a0ede1a6aace4' -> (Import Result ID: 'cc3410778a05ba383171de7b0610a30b') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=44500a491cbd3ad2fd85f899c42ee751 DependenciesID=7f9ea8385a7209bfcfb587570a7cc86a StaticDependenciesID=4ff2b179f9a7cbe128f9fa8980eb8685 
+Importing 'GUID: 50ffc0f4c6ad48444b8f0d7d66b25f3f - Path: Assets/HighwayRacer/Generated/Materials/Vehicle_Taillight.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 50ffc0f4c6ad48444b8f0d7d66b25f3f' -> (Import Result ID: '5af3b0a9ec8b9d84093fff429d89789a') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=6b38e669dc1344efe143b16b1195fc02 DependenciesID=ab2d859a9290cd2ae0698990210dfb6d StaticDependenciesID=37c446a0e71ee5b6ac2c02440cb691b1 
+Importing 'GUID: c0d22035e3a50f04f94de336ea17ae5b - Path: Assets/HighwayRacer/Generated/Materials/Car_Hub.mat' with importer (NativeFormatImporter)
+Imported 'GUID: c0d22035e3a50f04f94de336ea17ae5b' -> (Import Result ID: 'fc2f0ac553d19fbcb47a76a7cda4f454') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=881231475f039644a095c3e723ec7689 DependenciesID=4ef986dc3ae42457228ac34957c660f0 StaticDependenciesID=1ac2abd4d38d54126001d11bae0b6c12 
+Importing 'GUID: b1167bc71e5985d46acab090f2e2ca17 - Path: Assets/HighwayRacer/Generated/Materials/Glow_Neon_Pink.mat' with importer (NativeFormatImporter)
+Imported 'GUID: b1167bc71e5985d46acab090f2e2ca17' -> (Import Result ID: 'd955fa9a41456674668e348197f4bf41') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=301d565c8dd185a539215d4391a1a435 DependenciesID=9ac895622e2fa012acbad69a395e54d3 StaticDependenciesID=17830e1dbc0fc89c345a2383587146a7 
+Importing 'GUID: f115bb42c27f25a499346449898fd0e4 - Path: Assets/HighwayRacer/Generated/Materials/Neon_Pink.mat' with importer (NativeFormatImporter)
+Imported 'GUID: f115bb42c27f25a499346449898fd0e4' -> (Import Result ID: '53d3dcbce76cc808bd5809b8fc289884') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=fbe873c37536158eacc88e803f748a8f DependenciesID=e328d05ce83e85065ae816e556d6bba4 StaticDependenciesID=59921fdab6a5e89cd75166901ce3f614 
+Importing 'GUID: 022a8d1cbd530bf4abafe979a296261f - Path: Assets/HighwayRacer/Generated/Materials/Police_Light_Blue.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 022a8d1cbd530bf4abafe979a296261f' -> (Import Result ID: '64849534b2ab95c751ab83b9787313aa') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=63fe4caed3b48e86eea638df9f498761 DependenciesID=57884749496448535101b4cb62b1f885 StaticDependenciesID=7053c613c4e1c66cd1b68027640886b6 
+Importing 'GUID: 82a7549b0ff67f7449e34d800219b996 - Path: Assets/HighwayRacer/Generated/Materials/Neon_Purple.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 82a7549b0ff67f7449e34d800219b996' -> (Import Result ID: '818917a9a86f51363250c7bb2c95a472') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=4cf77a301df8bad70e53bff1478eba92 DependenciesID=2bf82a5e06f8358f8b4931b1e9129a7a StaticDependenciesID=7efc859d908c98dcdde7bd0eb6701e0a 
+Importing 'GUID: 034e86a84534d60479b0e9708bc7ccb9 - Path: Assets/HighwayRacer/Generated/Materials/Pickup_Health_White.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 034e86a84534d60479b0e9708bc7ccb9' -> (Import Result ID: '2e7e2296df964ec8ce42de8a5aa841d0') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=8d36d4796febc8aad7c55c3ae143b53b DependenciesID=cd6d2f304e9e11bde03a8ca01a4afbd7 StaticDependenciesID=08ea6b1ba474940e1f19500170326b18 
+Importing 'GUID: 13dd8054ef1e1d04fa277ff676369b25 - Path: Assets/HighwayRacer/Generated/Materials/FX_GlowParticle.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 13dd8054ef1e1d04fa277ff676369b25' -> (Import Result ID: 'ffee97ce5981a1c1da3b3717ccc5fc62') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=b0b5ba3cd495f81b2721903815e58538 DependenciesID=bfc3e1ffa6f01f06e03a51156163e1c3 StaticDependenciesID=05080307b7708b3251b74ed4b6cb9e8e 
+Importing 'GUID: 537a7e86ca667a942b512faaf71784f2 - Path: Assets/HighwayRacer/Generated/Materials/Pickup_Nitro_Cap.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 537a7e86ca667a942b512faaf71784f2' -> (Import Result ID: 'e4444f2a80763af3eb062e911036564d') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=2fb1da3a7d5d574cf74745020d1680c0 DependenciesID=32be23734655ec57ecfd762696eb18c5 StaticDependenciesID=eff100a9573505d514f0082ab563402c 
+Importing 'GUID: 6327266f3219d1b419d3fbf297892c9e - Path: Assets/HighwayRacer/Generated/Materials/Car_BrakeDisc.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 6327266f3219d1b419d3fbf297892c9e' -> (Import Result ID: 'db9b0f2ec9dc4ef2c2b85922b6dd2ef9') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=53aa1ba69a7cb5faa946b954c2f77ade DependenciesID=7fc6d13cf2508bce1c930bbaeb21ff32 StaticDependenciesID=c7afda6db8dffff33cb3b1f2d36d1a54 
+Importing 'GUID: 836dd8c82b2da9747ae9ce477d9dc65e - Path: Assets/HighwayRacer/Generated/Materials/Road_Marking.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 836dd8c82b2da9747ae9ce477d9dc65e' -> (Import Result ID: 'df36a7b4e1f26e17b9402ff620689b96') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=07256c5fe23862be86490756774545c7 DependenciesID=032fedf15247626c36971307f420109b StaticDependenciesID=5958fe2ecb60f3c3656f3ed6e8c3aea4 
+Importing 'GUID: d3a388c469de78e45bbfec56f0846331 - Path: Assets/HighwayRacer/Generated/Materials/Vehicle_Cargo.mat' with importer (NativeFormatImporter)
+Imported 'GUID: d3a388c469de78e45bbfec56f0846331' -> (Import Result ID: 'cbeac47a1727aead65badbe5a881346c') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=f8467c18cfac4d616fb213f3381377d0 DependenciesID=effb7a906da10783a9aefff274a659c3 StaticDependenciesID=5b598120b8eda2d640a2428de01096d1 
+Importing 'GUID: 24c80b3bbc9343d46b72a5d14980b35f - Path: Assets/HighwayRacer/Generated/Materials/Glow_LampHalo.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 24c80b3bbc9343d46b72a5d14980b35f' -> (Import Result ID: '17df789ee89912f4d7e4958a3516eef8') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=057da29151a6a9ecb73e0b6c75b90dae DependenciesID=53f1d07f6b6037df76455c73da10caa6 StaticDependenciesID=9d833c86f9a65ec887b3e3a027d6d963 
+Importing 'GUID: 84b6623bf4678d84c818e833a694d9e9 - Path: Assets/HighwayRacer/Generated/Materials/Road_Marking_Edge.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 84b6623bf4678d84c818e833a694d9e9' -> (Import Result ID: '6115fec7b7175bc08a4aa5ea87f9558f') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=8174945e153d05764026786532d1cb8c DependenciesID=51900ac52144430787f3def52f32be4f StaticDependenciesID=26dc0300a5f5e8186a175adad026c61e 
+Importing 'GUID: a465ffaea89916e4e81ff015ccb5390d - Path: Assets/HighwayRacer/Generated/Materials/Police_Light_Off.mat' with importer (NativeFormatImporter)
+Imported 'GUID: a465ffaea89916e4e81ff015ccb5390d' -> (Import Result ID: '3e80d924b4791addd7cb40d1f464d862') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=d02a256c349e4ee8d6d63d4b1c7d9efa DependenciesID=e86986171ca9bcb9984d246bf1cc5d69 StaticDependenciesID=bff7f1f79b7e7a0cdc70a38eed4e39e0 
+Importing 'GUID: d48733beab50c0542930dd5d4b24194f - Path: Assets/HighwayRacer/Generated/Materials/FX_Smoke.mat' with importer (NativeFormatImporter)
+Imported 'GUID: d48733beab50c0542930dd5d4b24194f' -> (Import Result ID: '8f12fa2a22fda7f6ec9cf214a2bf9c31') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=5883680b6bb3707de5fbc18c686510a7 DependenciesID=a53181b17f18636c2aa871fc3ea475ad StaticDependenciesID=2421a3e95c1bb4898bf732818801d586 
+Importing 'GUID: e4d2f80a16d24e145a57e038ca43bf5f - Path: Assets/HighwayRacer/Generated/Materials/Car_Glass.mat' with importer (NativeFormatImporter)
+Imported 'GUID: e4d2f80a16d24e145a57e038ca43bf5f' -> (Import Result ID: 'c5b4e70fea4047e88171e3ba773a1897') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=8fc4d6c0969a5d86f213fb2d45f391a0 DependenciesID=e46d758aad1f92dc9be1149fc3c4eb68 StaticDependenciesID=eb958b497bfd1c042be5d37c1faad526 
+Importing 'GUID: e47e4dcf157df3f438da9967a4d69f54 - Path: Assets/HighwayRacer/Generated/Materials/Car_Taillight.mat' with importer (NativeFormatImporter)
+Imported 'GUID: e47e4dcf157df3f438da9967a4d69f54' -> (Import Result ID: '69a98aa103de6b86a1cb2415c33d0b8e') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=26ba7626fee8d383a9e84d347b4ce085 DependenciesID=60913ec54e57f6d0bdf9d89bb924b03b StaticDependenciesID=dafd0eb74131d95480843ef530c8e6cd 
+Importing 'GUID: 6517cce07c8ee1d4a99c7c0657cfd9a1 - Path: Assets/HighwayRacer/Generated/Materials/Metal_Dark.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 6517cce07c8ee1d4a99c7c0657cfd9a1' -> (Import Result ID: '3a545e5d0a6004f6933ee7ec24a879dc') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=ea45ed9bafcbabd6c03f73c73e3f7617 DependenciesID=698e29c2b9d87baae70e19d63158a798 StaticDependenciesID=59df079d4a2f1013062635a0d274dc3e 
+Importing 'GUID: a50b956bfc1d1694da2c7c82cb388f50 - Path: Assets/HighwayRacer/Generated/Materials/Pickup_Nitro.mat' with importer (NativeFormatImporter)
+Imported 'GUID: a50b956bfc1d1694da2c7c82cb388f50' -> (Import Result ID: '5f13e2097e708392c57b6e464e5e49ce') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=4d3b921973bccae476cdf9b2607fa3f8 DependenciesID=88d407347b246806d7af34e30f6db805 StaticDependenciesID=472c8b0d7a162a63279137b23b33f15d 
+Importing 'GUID: 06a55378fe881f74eb59925395411f97 - Path: Assets/HighwayRacer/Generated/Materials/Pickup_Money.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 06a55378fe881f74eb59925395411f97' -> (Import Result ID: '6644494e02caafdb438e53b8c3268e28') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=c7f0ba39746d8338b1cbbe3e674bb286 DependenciesID=64d8e42148db384cc2e74d97e13ab2fe StaticDependenciesID=a7fceb223666e947d8df21bde38775e9 
+Importing 'GUID: 169c2ff59ad5e9f42ac0efad14af7f0b - Path: Assets/HighwayRacer/Generated/Materials/Glow_Underglow.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 169c2ff59ad5e9f42ac0efad14af7f0b' -> (Import Result ID: '1141d9eccc421f536d8d555dd9e6993c') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=e79e63a958a1ebd9c8e8e3e052a33295 DependenciesID=7097030db015a3f63633abc1aa516bae StaticDependenciesID=964d8c57964dfa0429741e3507d3a634 
+Importing 'GUID: 169edf4c733a21b47a0813c5d1678f6c - Path: Assets/HighwayRacer/Generated/Materials/Glow_Indicator.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 169edf4c733a21b47a0813c5d1678f6c' -> (Import Result ID: '59b5217de1fd494087dd65249ae9c571') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=e4a82a9fa55fa5ed8ee529b51bf40a0e DependenciesID=10c3a9cadb572563b5a285e939c160ed StaticDependenciesID=e8754f3f88babc1bf146c3eb7f0537e8 
+Importing 'GUID: 36dd7a6cd66ee4043b4a466b949b3a73 - Path: Assets/HighwayRacer/Generated/Materials/Neon_Cyan.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 36dd7a6cd66ee4043b4a466b949b3a73' -> (Import Result ID: 'c2a3ab643fa3699d26d0439490cd5838') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=0f48f604120603a53e8e0dd7662d2dc4 DependenciesID=83decfad75123204f59e20413bd12708 StaticDependenciesID=43c1d5751825d2193c7ed2a866833a10 
+Importing 'GUID: 86cad1d9e98bf7841aa3ec8ecd5bde5b - Path: Assets/HighwayRacer/Generated/Materials/Police_Body.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 86cad1d9e98bf7841aa3ec8ecd5bde5b' -> (Import Result ID: '90b5bef0db703cb80b88103aab8c8919') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=3b2a49c7ee43161ba4b460ad97a64461 DependenciesID=79ed239eb8973f92794b3fa588e62f52 StaticDependenciesID=55aff9705969ff1ef597f264be3a6cb2 
+Importing 'GUID: 861d52a7ffa7dec49885a7dcd8a4ddb5 - Path: Assets/HighwayRacer/Generated/Materials/Vehicle_Trim.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 861d52a7ffa7dec49885a7dcd8a4ddb5' -> (Import Result ID: '05803bf39cc912a4940b6d26c80a49d3') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=a5333e15119528bdf7a6a841e84b157f DependenciesID=5c590fef9090e944d337dea5d56b4df7 StaticDependenciesID=eec34979a4d6762bb2bb20a94e9bf882 
+Importing 'GUID: 96113986f1f3a3c40b9127722119d581 - Path: Assets/HighwayRacer/Generated/Materials/Glow_Police_Blue.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 96113986f1f3a3c40b9127722119d581' -> (Import Result ID: '592c6453c3b925d8c794911ee82635c4') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=dfa40c9dc1d62cad26ddbba24166c0a9 DependenciesID=f1b09d87b6be77f2fd2efc709a303d4d StaticDependenciesID=7a0e230015f2c10c3e1d603fcac19d12 
+Importing 'GUID: 960288b64c17ec64eb0dfebfdd2ad255 - Path: Assets/HighwayRacer/Generated/Materials/Glow_Brake.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 960288b64c17ec64eb0dfebfdd2ad255' -> (Import Result ID: 'af84ff0abaa4f0f71ba023020fcc0fd3') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=ff4d945eb8858bc0a7c670c09db55eb6 DependenciesID=0176b9b0aa2795890ccdc91437e4711e StaticDependenciesID=106d601bf7b121029908bddd7f622dfb 
+Importing 'GUID: d61c714c36d03ac4093a279365bbd9b1 - Path: Assets/HighwayRacer/Generated/Materials/Vehicle_Glass.mat' with importer (NativeFormatImporter)
+Imported 'GUID: d61c714c36d03ac4093a279365bbd9b1' -> (Import Result ID: 'e39e595ad9ec716116fd638a43d891ba') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=3df07fd3e3e3a4b4b45d1fc48e33037b DependenciesID=973e54fb069ea4531c5114eafc4ec7ac StaticDependenciesID=cdc9de7179bc4a7857d83482bc8fd270 
+Importing 'GUID: e699735c581d5fd47ba0fba7f826c5e9 - Path: Assets/HighwayRacer/Generated/Materials/FX_SpeedLine.mat' with importer (NativeFormatImporter)
+Imported 'GUID: e699735c581d5fd47ba0fba7f826c5e9' -> (Import Result ID: '1a59548e5896f379e9abe30c57b068be') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=d40198bdcdec48d5987658e2e08c58eb DependenciesID=aaa1b16fa9c3af29102285a8324e3dab StaticDependenciesID=89dbfe35e3949fef36aba416baa8ecc2 
+Importing 'GUID: 37b7c6422efbc2c469e7dbd81a224519 - Path: Assets/HighwayRacer/Generated/Materials/Skyline_Windows.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 37b7c6422efbc2c469e7dbd81a224519' -> (Import Result ID: '5f09a16ffeb0e491f4a125f54566ae33') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=4dc9aa026a17fdd276acd76ea3d1269e DependenciesID=dba244e2de139624f3f57c48f8daa105 StaticDependenciesID=e0614718ca5df54187dabd4ac460cb27 
+Importing 'GUID: 4764652122896464181310e2b92ee9a0 - Path: Assets/HighwayRacer/Generated/Materials/Police_Light_Red.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 4764652122896464181310e2b92ee9a0' -> (Import Result ID: '11d531d16c0bfc17616da3ff7641dc1a') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=23d47157973d79b855dfad99f753b80a DependenciesID=0cdced675efbc37ae18ba4b6ab470025 StaticDependenciesID=7d01b8df384730f304fb2468fdee0a36 
+Importing 'GUID: 9721a595c4eef6240888d96c0b2ad42e - Path: Assets/HighwayRacer/Generated/Materials/Vehicle_Indicator.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 9721a595c4eef6240888d96c0b2ad42e' -> (Import Result ID: '97763406142975dc5ab3f0b21fd96c9d') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=deaaf9e129eaa148f55b548af6e129bf DependenciesID=834f81727452b1898c0b0e87679ab1be StaticDependenciesID=9892e95d3ca8c4d76a92e20be922ba47 
+Importing 'GUID: a8da2c0f0ab7fce4d99ad397c2bb4c6d - Path: Assets/HighwayRacer/Generated/Materials/Neon_Orange.mat' with importer (NativeFormatImporter)
+Imported 'GUID: a8da2c0f0ab7fce4d99ad397c2bb4c6d' -> (Import Result ID: '731e3c9b87c70cfa833ad4e6fbdf96d7') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=da032d48258b9bc5e208e62b54fb1ef8 DependenciesID=1e44351dd8775a59f63e8df66efd7d78 StaticDependenciesID=80947e9ce4b9ba00ba084bdd43ee7aa2 
+Importing 'GUID: 49d102097bb51b0498bbe2416cc01eb5 - Path: Assets/HighwayRacer/Generated/Materials/Glow_Health.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 49d102097bb51b0498bbe2416cc01eb5' -> (Import Result ID: '49bc0f8ebc9a73c74b883bc73cf49785') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=9ece3b4a7f8f31b69eeef10bb560e4b0 DependenciesID=49295b3826c0be9b2964093cde0fc19a StaticDependenciesID=3c06bf47a02d89d3becc081a4a329639 
+Importing 'GUID: 89de4cf26c1efca4f84d86bd5c1a0213 - Path: Assets/HighwayRacer/Generated/Materials/Car_Chrome.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 89de4cf26c1efca4f84d86bd5c1a0213' -> (Import Result ID: '200f9e7e4f7d235a5466fd47ad0e0ec2') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=cf8d5d60e0e2a6ebde105b92f3330b6f DependenciesID=04179409c582fa230b323a155900ecea StaticDependenciesID=1f1c2e4233aa1a09eb693c878bcc4a29 
+Importing 'GUID: b9cc357cda74a0e4680452f7ababd2b0 - Path: Assets/HighwayRacer/Generated/Materials/Vehicle_Rim.mat' with importer (NativeFormatImporter)
+Imported 'GUID: b9cc357cda74a0e4680452f7ababd2b0' -> (Import Result ID: 'c9e45c37ab01f882102c85a9cadbf25f') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=785bd5663877019c708e396459801fc7 DependenciesID=5a944b82ebe87ea34a9866327b0ed3af StaticDependenciesID=382c71bc4d9dd4a7ccc4dccbe01cd845 
+Importing 'GUID: c93801e7eebf32c448d778274e2043c8 - Path: Assets/HighwayRacer/Generated/Materials/Glow_Nitro.mat' with importer (NativeFormatImporter)
+Imported 'GUID: c93801e7eebf32c448d778274e2043c8' -> (Import Result ID: 'a08073b5586fa1616a55a5e1882d1004') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=860d6823142bca374dbafe1ce07fe2b8 DependenciesID=fb3c89c4ebfd72f4ab1c47e6e3bf47fc StaticDependenciesID=98d5c25d188fb66b52b25aee3042e05c 
+Importing 'GUID: 8a230c151120a0340ab55e199d92534d - Path: Assets/HighwayRacer/Generated/Materials/Concrete.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 8a230c151120a0340ab55e199d92534d' -> (Import Result ID: '2795c62b5b625f23b8c3600d4855fe41') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=d1860127b9a68afa4fb3520cb668f88d DependenciesID=4b46aa81c825eb7b5b0cc5d456228d95 StaticDependenciesID=3e9bbfbdf82029d118ae52d866ae343f 
+Importing 'GUID: aabfc76415495ac40bf595040311a591 - Path: Assets/HighwayRacer/Generated/Materials/Light_Strip_Warm.mat' with importer (NativeFormatImporter)
+Imported 'GUID: aabfc76415495ac40bf595040311a591' -> (Import Result ID: '9efad643485c935c7741a0968afd6c9a') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=7ecc47e057905ffb1930199aca6ed8e7 DependenciesID=642bb33e2a7713689a387855abc9ca1f StaticDependenciesID=c1a8ca2d31b292be176f53b219bb719d 
+Importing 'GUID: ca7b1621591a91249a4345eb3c5098fe - Path: Assets/HighwayRacer/Generated/Materials/Ground.mat' with importer (NativeFormatImporter)
+Imported 'GUID: ca7b1621591a91249a4345eb3c5098fe' -> (Import Result ID: 'e80743df74d6dca16d66c7fd220b0cf2') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=350cfb9fbe3873622808bb767b4f3c1a DependenciesID=0640c611a08e66d9d941245aeb58fdf6 StaticDependenciesID=5fcaf5c3a02b79dfadc1df71b0b63dd9 
+Importing 'GUID: 0b4d8c669722e7e419e32184666a866c - Path: Assets/HighwayRacer/Generated/Materials/FX_NitroFlame.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 0b4d8c669722e7e419e32184666a866c' -> (Import Result ID: '9ade05901473cea251180ee77f3ba70e') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=fe8f87a60b621a6dab2410d39d844617 DependenciesID=b6cc888948ba657c6fb56f99f0679e86 StaticDependenciesID=f9d6d175c541de6e7ef5c8a82442c6cb 
+Importing 'GUID: 1b2a220d211290844a69775a4823b627 - Path: Assets/HighwayRacer/Generated/Materials/Building_Windows.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 1b2a220d211290844a69775a4823b627' -> (Import Result ID: 'e1e23551ed06479c24447884fa1799d1') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=af190b7c8d536b6438b507c75ec86e0a DependenciesID=465727c2cfb04d9691d6d10f63afac07 StaticDependenciesID=1d6b3ffd738334bcd24f4c2cf7050d55 
+Importing 'GUID: 5bff6f2a9f832114d9630416297d0e04 - Path: Assets/HighwayRacer/Generated/Materials/Pickup_Health.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 5bff6f2a9f832114d9630416297d0e04' -> (Import Result ID: '4ce221caaa70aa8aadcf541d0c0439e0') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=3c6e540ee2d7c90d4e2de89bf8ddc355 DependenciesID=8d66cd252d1735338c21bd2885fc8a31 StaticDependenciesID=abe47bfaaa054e73492eed0834b69fe5 
+Importing 'GUID: fb2741011ead72e42b2590d8e24d4533 - Path: Assets/HighwayRacer/Generated/Materials/Glow_Headbeam.mat' with importer (NativeFormatImporter)
+Imported 'GUID: fb2741011ead72e42b2590d8e24d4533' -> (Import Result ID: '0ec7e24f1d74046eb418980901974a30') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=550cd43149e41e6ae608d41bef9d72c9 DependenciesID=c1d987d828a4d6baea50e57873333c9f StaticDependenciesID=eb5384866caff74ef69d64d5881a3ede 
+Importing 'GUID: 0cb2c2e53710da749880f290597cc17a - Path: Assets/HighwayRacer/Generated/Materials/Vehicle_Paint.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 0cb2c2e53710da749880f290597cc17a' -> (Import Result ID: '0fba1edfac3b90e6dfcabb983f9f9286') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=cfe57f03a39ddee33333c940aa77e1a2 DependenciesID=7cb7504be96863d576b1de36a2083344 StaticDependenciesID=003cd98b90522a77468e80c34aa27e92 
+Importing 'GUID: ec330f37ce09db7438ebb70614759ba3 - Path: Assets/HighwayRacer/Generated/Materials/FX_Spark.mat' with importer (NativeFormatImporter)
+Imported 'GUID: ec330f37ce09db7438ebb70614759ba3' -> (Import Result ID: '44d033470eddf55c90a8d25163a13b49') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=6a2708cf2848e7ff2825d94a835d8aa1 DependenciesID=29d5cef8e1ea83bfdf17641593c5f3db StaticDependenciesID=39d5106aeb3b04b4854cff0ac6eec7d3 
+Importing 'GUID: 0de1dac7b835a6e4d8b9fea9fbb6d0d5 - Path: Assets/HighwayRacer/Generated/Materials/Car_Trim.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 0de1dac7b835a6e4d8b9fea9fbb6d0d5' -> (Import Result ID: 'e9ddb59aaa0a648c987f79fdb697880b') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=f2e581017d5739eacafe4dd02bbd7766 DependenciesID=392153f74fddff8ce8ef1536bd4078eb StaticDependenciesID=297220dc4724f415b92ef1911b40d062 
+Importing 'GUID: 1de4e6897dcdee34fb05a2abf5ebf287 - Path: Assets/HighwayRacer/Generated/Materials/Vehicle_White.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 1de4e6897dcdee34fb05a2abf5ebf287' -> (Import Result ID: 'b9b0e919d5951852981673de0ec5118e') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=e1e920740bf04352f0d5bd906b196861 DependenciesID=df042c3cb817b3cb7a2c42cc5b6df55a StaticDependenciesID=481cb369e63caeaf31b0551b58785e48 
+Importing 'GUID: 1dec1eea4a63b2e4da1b4ba4e1fe37b7 - Path: Assets/HighwayRacer/Generated/Materials/Road_Asphalt.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 1dec1eea4a63b2e4da1b4ba4e1fe37b7' -> (Import Result ID: '97a64de33b1afce7329ae986e20e7858') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=f414f7915d8ef7cd5043aceb89d7ddd5 DependenciesID=933b1c07f930e22404b9d20270bdea92 StaticDependenciesID=741af86775f3b9d1ab29c70fd803c9b7 
+Importing 'GUID: 4d3144a5884959844abd11d9016debe7 - Path: Assets/HighwayRacer/Generated/Materials/Car_Headlight.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 4d3144a5884959844abd11d9016debe7' -> (Import Result ID: '2a748492d01268d7739833a996e710da') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=1425e10e9fb6328181b8543ea0371415 DependenciesID=a6d10515a0eafb25cd0265bc32e1a552 StaticDependenciesID=b87cee06444db1eb56914894fe2421e7 
+Importing 'GUID: 4dd46fea5cab3204f97b7ea650d0f4f2 - Path: Assets/HighwayRacer/Generated/Materials/FX_SkidMarks.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 4dd46fea5cab3204f97b7ea650d0f4f2' -> (Import Result ID: '83ef8df1fbea66d17efa4dc22e607f99') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=2b8464b1cabfb2eaf15a19f52ea0f73c DependenciesID=3ceb43f70d3a3f46569be1d2df5d9e90 StaticDependenciesID=2be45d3230a083dae9d9c29b57f2bd46 
+Importing 'GUID: 5d237ede2f797184a8685233fa3df2bf - Path: Assets/HighwayRacer/Generated/Materials/Barrier_Strip.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 5d237ede2f797184a8685233fa3df2bf' -> (Import Result ID: '99f1a2a705ae0092b63f3ab1a3876445') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=d669e17d982c08b6b5f1f75f996319c4 DependenciesID=b78fc1d88a9ad42f23698a22caa59c48 StaticDependenciesID=7c526a376f04b1f7c21360364646eb76 
+Importing 'GUID: 8da0ca9b5f1088240be9cdc19e65a1d5 - Path: Assets/HighwayRacer/Generated/Materials/Car_Indicator.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 8da0ca9b5f1088240be9cdc19e65a1d5' -> (Import Result ID: 'a99e24560e505dc290bddc3236185c32') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=6cc2e8c8e3c2494001c3622c9534f523 DependenciesID=eabd0697c34d5e13dbff65013e652886 StaticDependenciesID=2925e1daa4368f0939fd0370835c51c8 
+Importing 'GUID: 9da5028349865a240921e0654f7fbaba - Path: Assets/HighwayRacer/Generated/Materials/Moon.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 9da5028349865a240921e0654f7fbaba' -> (Import Result ID: 'd5a98a4a447fbb856c303953eed2ed34') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=9c840b3569891ad5029f5b68f45095c8 DependenciesID=e566f28b195707cb2bc26c4b56a88898 StaticDependenciesID=465eee5458a29503f49dccefe103e26d 
+Importing 'GUID: ad9f66b5b5ed2ab4eb4c9ff69a9d3007 - Path: Assets/HighwayRacer/Generated/Materials/Car_Tire.mat' with importer (NativeFormatImporter)
+Imported 'GUID: ad9f66b5b5ed2ab4eb4c9ff69a9d3007' -> (Import Result ID: '325302786e48b0342e22e3d0dd66857b') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=6c27aeff291c718c66f058946397fd43 DependenciesID=ac8f429b347b81d336eb3d76c38abad3 StaticDependenciesID=8090c52442604fdedde83614ee48078b 
+Importing 'GUID: cd597353c4f4ca549ab85ea3cddcf4a1 - Path: Assets/HighwayRacer/Generated/Materials/Glow_Police_Red.mat' with importer (NativeFormatImporter)
+Imported 'GUID: cd597353c4f4ca549ab85ea3cddcf4a1' -> (Import Result ID: '8d104e1186f77becb61443244ddd4347') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=0b53e995b18ca36bf24fa6a539667d61 DependenciesID=a545c7cc498033d4cffe787d18669bba StaticDependenciesID=fbe51b8b0e0e4264a6dcfb11998e7ec6 
+Importing 'GUID: 1eb6bdad5cf2fc04e8c02127182ef075 - Path: Assets/HighwayRacer/Generated/Materials/Glow_Money.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 1eb6bdad5cf2fc04e8c02127182ef075' -> (Import Result ID: 'f2fe4187fda9e44798ea48ea2882c3f7') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=63b5a3d5f26a3e15570a7492b01e1df7 DependenciesID=f32cb475d06fd4096aa257f7f0ce9510 StaticDependenciesID=b36196c638dad5cbc69d0fdec726ccff 
+Importing 'GUID: be1a673a648a4a14cbe69ec5ff566bbb - Path: Assets/HighwayRacer/Generated/Materials/Car_Black.mat' with importer (NativeFormatImporter)
+Imported 'GUID: be1a673a648a4a14cbe69ec5ff566bbb' -> (Import Result ID: 'fd22ab34bee74c2b676223eeef0ceb18') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=a517f587405cf8443c3d2ce8273cbfae DependenciesID=8a4b8caf8de956ece6d45b13678ff15b StaticDependenciesID=d454e958d275190cb783da1a47758fd1 
+Importing 'GUID: de1b98368874e95439190ab68003dafd - Path: Assets/HighwayRacer/Generated/Materials/Vehicle_Tire.mat' with importer (NativeFormatImporter)
+Imported 'GUID: de1b98368874e95439190ab68003dafd' -> (Import Result ID: 'fc24a2dbc3c90a82739accaa8f78a903') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=102e8e847e9d66ed179b226a9daac855 DependenciesID=d08d4457c935f992d5e055deff75ba4c StaticDependenciesID=b59dde5c3b46e620862f59cd9e39b6be 
+Importing 'GUID: fe63664cc02cc864c85e19307cc436f8 - Path: Assets/HighwayRacer/Generated/Materials/Tunnel_Wall.mat' with importer (NativeFormatImporter)
+Imported 'GUID: fe63664cc02cc864c85e19307cc436f8' -> (Import Result ID: '8a246243a4ae80a0ff6e2b9eeac0f77e') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=e9c138cb90d9209dec00e7a5b5c2b286 DependenciesID=13041bf038374b7550e6e8711a2fdcc7 StaticDependenciesID=0ec0f586bb75f35f65349a3bb1fef8b8 
+Importing 'GUID: 5f59ddd984ad70f47aa78407f0a6d442 - Path: Assets/HighwayRacer/Generated/Materials/Tunnel_Panel.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 5f59ddd984ad70f47aa78407f0a6d442' -> (Import Result ID: 'b0350b7c393df140eed0493b86ba584c') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=1e97b301974e2576c4bcd5e2d505e3dc DependenciesID=f0d622b68ae13ac8cd35024af0ff038f StaticDependenciesID=50e744dc06faeab935b0cd21efb03653 
+Importing 'GUID: 7f68532c21478b542a5ddad6a1bb0030 - Path: Assets/HighwayRacer/Generated/Materials/Glow_Tail.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 7f68532c21478b542a5ddad6a1bb0030' -> (Import Result ID: '367552638ad761e28dc2bdd9c8d28353') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=5b514dfb221ead406ddfce48d00d87d5 DependenciesID=1c371393da8e7553e4d45e86a44b8be5 StaticDependenciesID=0b730499124531e97bd1fd7ce3c696a0 
+Importing 'GUID: ff260c3bc2e26a84c97e0c922b54f57f - Path: Assets/HighwayRacer/Generated/Materials/Lamp_Head.mat' with importer (NativeFormatImporter)
+Imported 'GUID: ff260c3bc2e26a84c97e0c922b54f57f' -> (Import Result ID: 'b6db404937008f6076df142a71eb892f') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=11003247f670d9fc449adbc8dca72214 DependenciesID=b6753e55ef128b45dd900e91840e7528 StaticDependenciesID=b99abbbb16a7f85406f81b897df6c297 
+Importing 'GUID: ff7dc0314dcfdbd48aa449e8c3353e02 - Path: Assets/HighwayRacer/Generated/Materials/Vehicle_Headlight.mat' with importer (NativeFormatImporter)
+Imported 'GUID: ff7dc0314dcfdbd48aa449e8c3353e02' -> (Import Result ID: 'cbf5ab5f659622e5b5e6aabb919bfaf2') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=2d00891685201b607610293196bc8edb DependenciesID=652045d50f3df74936d018fff9a497c8 StaticDependenciesID=712964c9cacbfac2095763936ae326f1 
+Importing 'GUID: 5131ebd9442cbb241aa7db83e33eecf4 - Path: Assets/HighwayRacer/Generated/Meshes/Wheel_0.37_0.28.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 5131ebd9442cbb241aa7db83e33eecf4' -> (Import Result ID: '4a336a2bce920cab727ccbc1f8251f04') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=4d074279f0d3e9d9dea3b9c57b38bf10 DependenciesID=10dc9aebda620469786f139529bebfb7 StaticDependenciesID=8c3dfa21c9a2d6ad6912a3635e38008b 
+Importing 'GUID: 23920e44bfe0bfa418cac8589cf320b4 - Path: Assets/HighwayRacer/Generated/Meshes/Skyline_Block.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 23920e44bfe0bfa418cac8589cf320b4' -> (Import Result ID: 'ab3494cc0e27c33440a687f487b2552a') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=4e007c95b86ff1f28b0d79075675da75 DependenciesID=fe8e1b238fced5d9f77b334465926807 StaticDependenciesID=c57688616ac73a5021f02ed23aecdba7 
+Importing 'GUID: 7399b41bc67df22499d07f98cb4b2f44 - Path: Assets/HighwayRacer/Generated/Meshes/Traffic_Sports_Body.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 7399b41bc67df22499d07f98cb4b2f44' -> (Import Result ID: '076260c764cf4d4b21cfade049461232') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=690a7b245f4c7924d8c82f68c1de55b2 DependenciesID=e699112401f8860c008b1aac7a583d27 StaticDependenciesID=e3d36a001da8f0800b314314a6e0fad5 
+Importing 'GUID: c37d8744e6d4e07479b45f98b81be28d - Path: Assets/HighwayRacer/Generated/Meshes/Pickup_Health.asset' with importer (NativeFormatImporter)
+Imported 'GUID: c37d8744e6d4e07479b45f98b81be28d' -> (Import Result ID: '2d30e599c9a177dbfd2805e14f2a496f') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=18ff3ae9a01fb03d6198d392f8fe5bc0 DependenciesID=b779f97ad453e530b2b45a341c0b322c StaticDependenciesID=56ebd0e22e744d223f21cc42256470f8 
+Importing 'GUID: 343589bb8eb20fa41839a53e3c3cb135 - Path: Assets/HighwayRacer/Generated/GameAssets.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 343589bb8eb20fa41839a53e3c3cb135' -> (Import Result ID: 'eddf2ba0f9fbc47e11f9c76360828936') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=85a3c1d78d2e1a6d051aa23c3af6c47c DependenciesID=bc0d486c6bbd48f3e8397e2b189c3a7b StaticDependenciesID=8cae43aac1b048dd50cc3e96af7b1257 
+Importing 'GUID: 9442adf5c5ca17a408372959c3253bae - Path: Assets/HighwayRacer/Generated/Meshes/Wheel_0.42_0.30.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 9442adf5c5ca17a408372959c3253bae' -> (Import Result ID: '61304f1296b4f33645f3ff69d9a60f13') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=f70d61f7c69fa00ee11e7d552107b7e2 DependenciesID=d1ce7f7437f53b1f9e7209b0868d129f StaticDependenciesID=6c1314c3bfaa47b1810e6aced7109537 
+Importing 'GUID: d54f5049b872a7547b12363a3a8d3ec5 - Path: Assets/HighwayRacer/Generated/Meshes/Traffic_Van_Body.asset' with importer (NativeFormatImporter)
+Imported 'GUID: d54f5049b872a7547b12363a3a8d3ec5' -> (Import Result ID: '47bf2358cffb485cbc6aa0d59e36e993') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=322c7bfc261644411f1a7ba6161df0a4 DependenciesID=97c949c3d407e82ec883ed724cad7484 StaticDependenciesID=bbe54bd0510c9c735968cd024e26dcb4 
+Importing 'GUID: 56cf76865eda2a2418aa39ec6943f0a8 - Path: Assets/HighwayRacer/Generated/Meshes/Wheel_0.40_0.30.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 56cf76865eda2a2418aa39ec6943f0a8' -> (Import Result ID: '2b10a02c58b89457e21162fc3e4fe253') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=1cf5f3d6b918fab90ac28391ecc090c8 DependenciesID=46bb426369dfcbb503b003b881da60ae StaticDependenciesID=4f5f5537b953ae0bec3ac4a30a7b79be 
+Importing 'GUID: a6bbd1e9d2b229047b85e28aff15af8a - Path: Assets/HighwayRacer/Generated/Meshes/Wheel_0.34_0.26.asset' with importer (NativeFormatImporter)
+Imported 'GUID: a6bbd1e9d2b229047b85e28aff15af8a' -> (Import Result ID: '73352a3e74eff2ad504e4d309a74e245') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=30d60724b6ded8b16e91f94d0dd3d670 DependenciesID=e3132c7b42a6146cfa78e0dd0d69db92 StaticDependenciesID=35933b47972e2028fcba6d4bcdc8960c 
+Importing 'GUID: c6fef63b1b96c1844b6b92a47c83b126 - Path: Assets/HighwayRacer/Generated/Meshes/Road_Barriers.asset' with importer (NativeFormatImporter)
+Imported 'GUID: c6fef63b1b96c1844b6b92a47c83b126' -> (Import Result ID: 'b884e31aa88a5c9af960959f481a27d3') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=eca10796422b1674382897d82df7fe65 DependenciesID=8334bc49f210db54fb8880c1d360a999 StaticDependenciesID=bcd2d1c559c277c43f31bb2dfd109cdf 
+Importing 'GUID: b7c50537766878b4fbe3910a0778e376 - Path: Assets/HighwayRacer/Generated/Meshes/Pickup_Nitro.asset' with importer (NativeFormatImporter)
+Imported 'GUID: b7c50537766878b4fbe3910a0778e376' -> (Import Result ID: '31ae35556f74a07757287529b40fd413') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=dad89ed735c46b1fc0cc8f72ba18b09c DependenciesID=04974890cbb9c7255fa16624d2664d2c StaticDependenciesID=ef21893c812b1fba98414366db5c54aa 
+Importing 'GUID: d7404b34d1b6bac4abc921ac4e51609b - Path: Assets/HighwayRacer/Generated/Meshes/Road_Markings.asset' with importer (NativeFormatImporter)
+Imported 'GUID: d7404b34d1b6bac4abc921ac4e51609b' -> (Import Result ID: '3bab74e43c1433adf6bc3e1a2d3fac48') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=75c8ef07a53a206c64914651b3f5622b DependenciesID=ab1bf82b5444dac5cd1712f9e8755a52 StaticDependenciesID=685ede79592055254890842d3e9a36f7 
+Importing 'GUID: 1818f56d9f1203449bb322c73a4e3bf4 - Path: Assets/HighwayRacer/Generated/Meshes/Pickup_Coin.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 1818f56d9f1203449bb322c73a4e3bf4' -> (Import Result ID: 'cfe9fdd777b5d302a84ec73b08aa70dc') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=f0a5500b7d46a71f66eb9e398875606c DependenciesID=625411905dc070e334a57c738ef26a81 StaticDependenciesID=4fed4f5cbbe4fc7ef94e194250a36170 
+Importing 'GUID: 68d2cb8cff4a3aa43b8f33d1eb0e284c - Path: Assets/HighwayRacer/Generated/Meshes/Traffic_Sedan_Body.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 68d2cb8cff4a3aa43b8f33d1eb0e284c' -> (Import Result ID: 'b3a936dd8de64402a54b6d79166c42dd') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=f2eba1411b5609fe56ccdae9c44c2643 DependenciesID=b5ec3b8bab7d3873a4eda7a588b077a2 StaticDependenciesID=c733cefdff9d2a8661c8ac7ab3090959 
+Importing 'GUID: 0a3c4c7dae1857a4695f26e8961cc54a - Path: Assets/HighwayRacer/Generated/Meshes/Building_Block.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 0a3c4c7dae1857a4695f26e8961cc54a' -> (Import Result ID: 'db857c2b1464cbbf7e15688c56c15b05') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=50786b2a114b4ff8045aad5d7f5db7f0 DependenciesID=8eb56c89baca2d88786d847198bf0752 StaticDependenciesID=fd8b6a9270ba4a032c08b343fd17e058 
+Importing 'GUID: ea264dd2e1f61bd4cb1c19078f96bd56 - Path: Assets/HighwayRacer/Generated/Meshes/Police_Interceptor_Body.asset' with importer (NativeFormatImporter)
+Imported 'GUID: ea264dd2e1f61bd4cb1c19078f96bd56' -> (Import Result ID: '819c64857bfe0d257b1d6c4ee6b3b0e2') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=7c9da105b8c6af66d397064f8bd10482 DependenciesID=e6218812cd47bf7421d211b1db860a10 StaticDependenciesID=8f5f13176029e5821e13ad5544801cc2 
+Importing 'GUID: eb29aaf0d46d3b74096f1493a788e736 - Path: Assets/HighwayRacer/Generated/Meshes/Wheel_0.52_0.34.asset' with importer (NativeFormatImporter)
+Imported 'GUID: eb29aaf0d46d3b74096f1493a788e736' -> (Import Result ID: 'e1fb6145e383e4545cd121ce818ec6a4') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=b10b54abe51ef0a0abdc59845bbaf520 DependenciesID=3875a39ecd5639f6885fdaab55ab59ba StaticDependenciesID=5a29306e366a865ceacb229ea97dac93 
+Importing 'GUID: 2d80418285951a246a8a26e1e97b96b4 - Path: Assets/HighwayRacer/Generated/Meshes/Traffic_Truck_Body.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 2d80418285951a246a8a26e1e97b96b4' -> (Import Result ID: 'd361318d30ff8b47b9e33b08336233aa') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=486ae3ab8de83d505ebd99418b7afe59 DependenciesID=6d5c540aa2cabdd543af7afb408b7800 StaticDependenciesID=9174fea11dddf878ecfa6359748a7718 
+Importing 'GUID: 5dbfdb52ef0684a47adf4d6a05804821 - Path: Assets/HighwayRacer/Generated/Meshes/Traffic_SUV_Body.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 5dbfdb52ef0684a47adf4d6a05804821' -> (Import Result ID: '239219082c99a48174d14073e6058acf') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=341a62098055dae7a3960a1f32ae63dc DependenciesID=5bb45a5abe2eed143cbe89c777574210 StaticDependenciesID=4857c6ab7ae2eb905b293ba6233795ec 
+Importing 'GUID: 1e7875f49b3b3474986552d24ae8794b - Path: Assets/HighwayRacer/Generated/CarCatalog.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 1e7875f49b3b3474986552d24ae8794b' -> (Import Result ID: '6ae6c0e4869a37acddff7e6c4ff97a8b') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=b7d0aaf337357ef88791bddba1845227 DependenciesID=4f7bf738a34b9b594dd8561d6e874b9e StaticDependenciesID=48c2c2a9700bcf86a54d1f2146d04f6d 
+Importing 'GUID: ee600734f54e9d64cb8761409a94286c - Path: Assets/HighwayRacer/Generated/Meshes/Police_Cruiser_Body.asset' with importer (NativeFormatImporter)
+Imported 'GUID: ee600734f54e9d64cb8761409a94286c' -> (Import Result ID: '12b4d53e54a9216b69e05eae1ce84059') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=29ea1842e568847a88950a85cd465161 DependenciesID=b156ab06a4a36dcbdb702d594bc8ca93 StaticDependenciesID=1c8a9420d93b2911756d0be6ea0cec7c 
+Importing 'GUID: 2fbe24c237add524e903ec5e70813393 - Path: Assets/HighwayRacer/Generated/Meshes/Wheel_0.33_0.26.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 2fbe24c237add524e903ec5e70813393' -> (Import Result ID: 'e1061a731db692b3f24237cf0b1a951b') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=bd4362a2e03ed13bbf79d6b096068759 DependenciesID=3bc09166d995a8f3220bf1ff557a3bc3 StaticDependenciesID=dca2eb9856ba65fc1261e46bbfbd9118 
+Refreshing native plugins compatible for Editor in 4.72 ms, found 3 plugins.
+Asset Pipeline Refresh (id=0e38cdd499373644b8d4701280b9acd7): Total: 0.143 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 21bf3a90e882aad4985b79bfffa7f936 - Path: Assets/HighwayRacer/Scenes/HighwayRacer.unity' with importer (DefaultImporter)
+Imported 'GUID: 21bf3a90e882aad4985b79bfffa7f936' -> (Import Result ID: '42c579d09af75f029c7aad8fd18c0b0c') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=cee6f05bac586c1c155e5c1af7007688 DependenciesID=a22e9f1844019b0fc31cfaed0a7546f3 StaticDependenciesID=185b7c3a1186580a62d3d09178ad53f0 
+Refreshing native plugins compatible for Editor in 5.09 ms, found 3 plugins.
+Asset Pipeline Refresh (id=8ec903e5a75e26e409c181b4eeffe6c6): Total: 0.023 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=1c62abaec4adbde4ca744c6c5cd38834): Total: 0.015 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+[Highway Racer] Build complete. Scene: Assets/HighwayRacer/Scenes/HighwayRacer.unity — press Play. Render pipeline: Built-in
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+HighwayRacer.EditorTools.HighwayRacerBuilder:BuildGame () (at Assets/HighwayRacer/Editor/HighwayRacerBuilder.cs:62)
+
+(Filename: Assets/HighwayRacer/Editor/HighwayRacerBuilder.cs Line: 62)
+
+Batchmode quit successfully invoked - shutting down!
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-USER-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-USER channel disconnected successfully.
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+Exiting batchmode successfully now!
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0

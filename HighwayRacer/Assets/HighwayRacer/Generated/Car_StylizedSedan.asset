@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de65257d04f31064eb52cf5fcaf266c9, type: 3}
+  m_Name: Car_StylizedSedan
+  m_EditorClassIdentifier: Assembly-CSharp::HighwayRacer.CarDefinition
+  carId: stylized_sedan
+  displayName: Stylized Sedan
+  price: 0
+  modelPrefab: {fileID: 919132149155446097, guid: 385cf1fa2e190ef43b51e540c831aaa4, type: 3}
+  minSpeedKmh: 70
+  maxSpeedKmh: 190
+  nitroMaxSpeedKmh: 265
+  acceleration: 9
+  nitroAcceleration: 18
+  brakeDeceleration: 20
+  coastDeceleration: 3.5
+  maxLateralSpeed: 11
+  lateralAcceleration: 38
+  maxHealth: 100
+  nitroCapacitySeconds: 5
